@@ -1,0 +1,3179 @@
+{
+  "brandName": "Queen Selective Perfume",
+  "city": "Астана",
+  "instagram": "queen_perfumeastana",
+  "instagramUrl": "https://www.instagram.com/queen_perfumeastana/",
+  "whatsapp": "+7 707 420 0563",
+  "whatsappUrl": "https://wa.me/77074200563",
+  "bio": "Персональный куратор и консультант по парфюмерии",
+  "priceLine": "Уточнить у консультанта",
+  "trialNote": "Пробный каталог: названия собраны по подписям к публикациям Instagram. Список может быть неполным.",
+  "items": [
+    {
+      "id": "this-is-not-testosterone",
+      "model": "This Is Not Testosterone",
+      "brand": "Hormone Paris",
+      "brandKnown": true,
+      "notes": [
+        "Свежий",
+        "уверенный",
+        "заметный шлейф"
+      ],
+      "notesText": "Свежий; уверенный; заметный шлейф",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Dc6GnKbNvxJ/",
+      "verification": "",
+      "photo": "assets/img/bottles/this-is-not-testosterone.webp"
+    },
+    {
+      "id": "gaba",
+      "model": "GABA",
+      "brand": "",
+      "brandKnown": false,
+      "notes": [
+        "Мягкий",
+        "уютный",
+        "аромат спокойствия"
+      ],
+      "notesText": "Мягкий; уютный; аромат спокойствия",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Dc3msF6N5Fd/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "this-is-not-caffeine",
+      "model": "This Is Not Caffeine",
+      "brand": "Hormone Paris",
+      "brandKnown": true,
+      "notes": [
+        "Тёплый",
+        "насыщенный",
+        "соблазнительный"
+      ],
+      "notesText": "Тёплый; насыщенный; соблазнительный",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Dc0_8LZNjUI/",
+      "verification": "",
+      "photo": "assets/img/bottles/this-is-not-caffeine.webp"
+    },
+    {
+      "id": "this-is-not-dopamine",
+      "model": "This Is Not Dopamine",
+      "brand": "Hormone Paris",
+      "brandKnown": true,
+      "notes": [
+        "Глубокий",
+        "провокационный",
+        "притягательный"
+      ],
+      "notesText": "Глубокий; провокационный; притягательный",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcycGdwtXRB/",
+      "verification": "",
+      "photo": "assets/img/bottles/this-is-not-dopamine.webp"
+    },
+    {
+      "id": "can-t-get-enough",
+      "model": "Can't Get Enough",
+      "brand": "Initio",
+      "brandKnown": true,
+      "notes": [
+        "Глубокий",
+        "соблазнительный"
+      ],
+      "notesText": "Глубокий; соблазнительный",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcvxelJNcS4/",
+      "verification": "",
+      "photo": "assets/img/bottles/can-t-get-enough.webp"
+    },
+    {
+      "id": "mojave-ghost",
+      "model": "Mojave Ghost",
+      "brand": "Byredo",
+      "brandKnown": true,
+      "notes": [
+        "Фиалка",
+        "магнолия",
+        "сандал",
+        "мускус",
+        "унисекс"
+      ],
+      "notesText": "Фиалка; магнолия; сандал; мускус; унисекс",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DctSqquNdDy/",
+      "verification": "",
+      "photo": "assets/img/bottles/mojave-ghost.webp"
+    },
+    {
+      "id": "amber-wood",
+      "model": "Amber Wood",
+      "brand": "Ajmal",
+      "brandKnown": true,
+      "notes": [
+        "Восточный",
+        "амбра",
+        "уд",
+        "древесные ноты"
+      ],
+      "notesText": "Восточный; амбра; уд; древесные ноты",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcqxgrMN5RG/",
+      "verification": "",
+      "photo": "assets/img/bottles/amber-wood.webp"
+    },
+    {
+      "id": "arabians-tonka",
+      "model": "Arabians Tonka",
+      "brand": "Montale",
+      "brandKnown": true,
+      "notes": [
+        "Шафран",
+        "бергамот",
+        "роза",
+        "тонка",
+        "уд",
+        "амбра"
+      ],
+      "notesText": "Шафран; бергамот; роза; тонка; уд; амбра",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcoJ98OtB2q/",
+      "verification": "",
+      "photo": "assets/img/bottles/arabians-tonka.webp"
+    },
+    {
+      "id": "aurica",
+      "model": "Aurica",
+      "brand": "",
+      "brandKnown": false,
+      "notes": [
+        "Элегантный",
+        "притягательный"
+      ],
+      "notesText": "Элегантный; притягательный",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcluNBjtigh/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "valaya",
+      "model": "Valaya",
+      "brand": "Parfums de Marly",
+      "brandKnown": true,
+      "notes": [
+        "Белые цветы",
+        "персик",
+        "цитрусы",
+        "мускус"
+      ],
+      "notesText": "Белые цветы; персик; цитрусы; мускус",
+      "volumes": [
+        "75 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Dci4c5DN2NK/",
+      "verification": "",
+      "photo": "assets/img/bottles/valaya.webp"
+    },
+    {
+      "id": "britannia",
+      "model": "Britannia",
+      "brand": "Roja Parfums",
+      "brandKnown": true,
+      "notes": [
+        "Цитрусы",
+        "персик",
+        "фиалка",
+        "какао",
+        "ваниль",
+        "амбра"
+      ],
+      "notesText": "Цитрусы; персик; фиалка; какао; ваниль; амбра",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcgUmUdNPVz/",
+      "verification": "",
+      "photo": "assets/img/bottles/britannia.webp"
+    },
+    {
+      "id": "hibiscus-mahajad",
+      "model": "Hibiscus Mahajád",
+      "brand": "Maison Crivelli",
+      "brandKnown": true,
+      "notes": [
+        "Extrait de Parfum",
+        "концентрация 32%",
+        "роза",
+        "гибискус",
+        "смородина",
+        "гранат"
+      ],
+      "notesText": "Extrait de Parfum; концентрация 32%; роза; гибискус; смородина; гранат",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Dcd0ydYN7tX/",
+      "verification": "32% — концентрация, не объём",
+      "photo": "assets/img/bottles/hibiscus-mahajad.webp"
+    },
+    {
+      "id": "outlands",
+      "model": "Outlands",
+      "brand": "Amouage",
+      "brandKnown": true,
+      "notes": [
+        "Дымный",
+        "древесно-пряный"
+      ],
+      "notesText": "Дымный; древесно-пряный",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcbT4OXN_9g/",
+      "verification": "",
+      "photo": "assets/img/bottles/outlands.webp"
+    },
+    {
+      "id": "torino25",
+      "model": "Torino25",
+      "brand": "Xerjoff",
+      "brandKnown": true,
+      "notes": [
+        "Грейпфрут",
+        "ревень",
+        "шафран",
+        "имбирь",
+        "кожа",
+        "амбра"
+      ],
+      "notesText": "Грейпфрут; ревень; шафран; имбирь; кожа; амбра",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcYpZLuNsJc/",
+      "verification": "",
+      "photo": "assets/img/bottles/torino25.webp"
+    },
+    {
+      "id": "ink-mark",
+      "model": "Ink Mark",
+      "brand": "Louis Vuitton",
+      "brandKnown": true,
+      "notes": [
+        "Сандал",
+        "белый ладан",
+        "амбра",
+        "унисекс"
+      ],
+      "notesText": "Сандал; белый ладан; амбра; унисекс",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcV_9NBtEk1/",
+      "verification": "",
+      "photo": "assets/img/bottles/ink-mark.webp"
+    },
+    {
+      "id": "moon-tale",
+      "model": "Moon Tale",
+      "brand": "Louis Vuitton",
+      "brandKnown": true,
+      "notes": [
+        "Лёгкая сладость",
+        "мягкая глубина"
+      ],
+      "notesText": "Лёгкая сладость; мягкая глубина",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcTd3HTtpPt/",
+      "verification": "",
+      "photo": "assets/img/bottles/moon-tale.webp"
+    },
+    {
+      "id": "rain-tea",
+      "model": "Rain Tea",
+      "brand": "Louis Vuitton",
+      "brandKnown": true,
+      "notes": [
+        "Лемонграсс",
+        "чай",
+        "китайская магнолия",
+        "роза"
+      ],
+      "notesText": "Лемонграсс; чай; китайская магнолия; роза",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcQ7JyqNL50/",
+      "verification": "",
+      "photo": "assets/img/bottles/rain-tea.webp"
+    },
+    {
+      "id": "blue-talisman-extrait",
+      "model": "Blue Talisman Extrait",
+      "brand": "Ex Nihilo",
+      "brandKnown": true,
+      "notes": [
+        "Цитрусы",
+        "цветочные оттенки",
+        "тёплая кремовая база"
+      ],
+      "notesText": "Цитрусы; цветочные оттенки; тёплая кремовая база",
+      "volumes": [
+        "50 мл",
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcOXKgfNTZQ/",
+      "verification": "",
+      "photo": "assets/img/bottles/blue-talisman-extrait.webp"
+    },
+    {
+      "id": "smoking-hot",
+      "model": "Smoking Hot",
+      "brand": "Kilian",
+      "brandKnown": true,
+      "notes": [
+        "Яблоко",
+        "корица",
+        "табак",
+        "бурбонская ваниль"
+      ],
+      "notesText": "Яблоко; корица; табак; бурбонская ваниль",
+      "volumes": [
+        "30 мл",
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DXW9hjYjMuU/",
+      "verification": "",
+      "photo": "assets/img/bottles/smoking-hot.webp"
+    },
+    {
+      "id": "musk-kashmir",
+      "model": "Musk Kashmir",
+      "brand": "",
+      "brandKnown": false,
+      "notes": [
+        "Мягкий",
+        "чистый",
+        "мускусный профиль"
+      ],
+      "notesText": "Мягкий; чистый; мускусный профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DXT8BeJjXKz/",
+      "verification": "Бренд в подписи не подтверждён",
+      "photo": ""
+    },
+    {
+      "id": "oud-voyager",
+      "model": "Oud Voyager",
+      "brand": "Tom Ford",
+      "brandKnown": true,
+      "notes": [
+        "Уд",
+        "пион",
+        "герань"
+      ],
+      "notesText": "Уд; пион; герань",
+      "volumes": [
+        "30 мл",
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DXJkrm9jfEY/",
+      "verification": "",
+      "photo": "assets/img/bottles/oud-voyager.webp"
+    },
+    {
+      "id": "neorio",
+      "model": "NeoRio",
+      "brand": "Xerjoff / Duran Duran",
+      "brandKnown": true,
+      "notes": [
+        "Современный аромат",
+        "точное описание не указано"
+      ],
+      "notesText": "Современный аромат; точное описание не указано",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DXD8ljvDaGG/",
+      "verification": "",
+      "photo": "assets/img/bottles/neorio.webp"
+    },
+    {
+      "id": "opus-v",
+      "model": "Opus V",
+      "brand": "Amouage",
+      "brandKnown": true,
+      "notes": [
+        "Восточный цветочный аромат"
+      ],
+      "notesText": "Восточный цветочный аромат",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DWyjPhXDYKi/",
+      "verification": "",
+      "photo": "assets/img/bottles/opus-v.webp"
+    },
+    {
+      "id": "grapefruit",
+      "model": "Grapefruit",
+      "brand": "Jo Malone",
+      "brandKnown": true,
+      "notes": [
+        "Цитрусовый профиль"
+      ],
+      "notesText": "Цитрусовый профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DWB275XjDds/",
+      "verification": "Точное название варианта в подписи не указано",
+      "photo": "assets/img/bottles/grapefruit.webp"
+    },
+    {
+      "id": "royal-oud",
+      "model": "Royal Oud",
+      "brand": "Creed",
+      "brandKnown": true,
+      "notes": [
+        "Древесный",
+        "удовый"
+      ],
+      "notesText": "Древесный; удовый",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV_L400jNHe/",
+      "verification": "",
+      "photo": "assets/img/bottles/royal-oud.webp"
+    },
+    {
+      "id": "epic",
+      "model": "Epic",
+      "brand": "Amouage",
+      "brandKnown": true,
+      "notes": [
+        "Шафран",
+        "кардамон",
+        "ладан",
+        "уд",
+        "кожа",
+        "сандал"
+      ],
+      "notesText": "Шафран; кардамон; ладан; уд; кожа; сандал",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV-PeTAjEhI/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "oud-zarian",
+      "model": "Oud Zarian",
+      "brand": "Creed",
+      "brandKnown": true,
+      "notes": [
+        "Бергамот",
+        "имбирь",
+        "роза",
+        "ладан",
+        "уд",
+        "сандал"
+      ],
+      "notesText": "Бергамот; имбирь; роза; ладан; уд; сандал",
+      "volumes": [
+        "30 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV8pb9bjJN-/",
+      "verification": "",
+      "photo": "assets/img/bottles/oud-zarian.webp"
+    },
+    {
+      "id": "red-tobacco",
+      "model": "Red Tobacco",
+      "brand": "Mancera",
+      "brandKnown": true,
+      "notes": [
+        "Корица",
+        "шафран",
+        "табак",
+        "ваниль",
+        "древесные ноты"
+      ],
+      "notesText": "Корица; шафран; табак; ваниль; древесные ноты",
+      "volumes": [
+        "60 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV72XRPDF07/",
+      "verification": "",
+      "photo": "assets/img/bottles/red-tobacco.webp"
+    },
+    {
+      "id": "althair",
+      "model": "Althair",
+      "brand": "Parfums de Marly",
+      "brandKnown": true,
+      "notes": [
+        "Бурбонская ваниль",
+        "дубовый оттенок"
+      ],
+      "notesText": "Бурбонская ваниль; дубовый оттенок",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV6Sdz-DEQM/",
+      "verification": "",
+      "photo": "assets/img/bottles/althair.webp"
+    },
+    {
+      "id": "musk-therapy",
+      "model": "Musk Therapy",
+      "brand": "Initio",
+      "brandKnown": true,
+      "notes": [
+        "Мускусный профиль"
+      ],
+      "notesText": "Мускусный профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV5LiTBDPdb/",
+      "verification": "",
+      "photo": "assets/img/bottles/musk-therapy.webp"
+    },
+    {
+      "id": "blonde-amber",
+      "model": "Blonde Amber",
+      "brand": "Clive Christian",
+      "brandKnown": true,
+      "notes": [
+        "Тёплый",
+        "амбровый"
+      ],
+      "notesText": "Тёплый; амбровый",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV3kKsfDNg9/",
+      "verification": "",
+      "photo": "assets/img/bottles/blonde-amber.webp"
+    },
+    {
+      "id": "guidance-46",
+      "model": "Guidance 46",
+      "brand": "Amouage",
+      "brandKnown": true,
+      "notes": [
+        "Груша",
+        "орех",
+        "ладан",
+        "роза",
+        "шафран",
+        "жасмин",
+        "сандал",
+        "ваниль",
+        "амбра"
+      ],
+      "notesText": "Груша; орех; ладан; роза; шафран; жасмин; сандал; ваниль; амбра",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV2fjR9jDn6/",
+      "verification": "",
+      "photo": "assets/img/bottles/guidance-46.webp"
+    },
+    {
+      "id": "kirke-overdose",
+      "model": "Kirke Overdose",
+      "brand": "Tiziana Terenzi",
+      "brandKnown": true,
+      "notes": [
+        "Фрукты",
+        "кремовая сладость",
+        "ваниль"
+      ],
+      "notesText": "Фрукты; кремовая сладость; ваниль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DVysmpxjfQt/",
+      "verification": "",
+      "photo": "assets/img/bottles/kirke-overdose.webp"
+    },
+    {
+      "id": "sedley",
+      "model": "Sedley",
+      "brand": "Parfums de Marly",
+      "brandKnown": true,
+      "notes": [
+        "Свежий цитрусовый профиль"
+      ],
+      "notesText": "Свежий цитрусовый профиль",
+      "volumes": [
+        "75 мл",
+        "125 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DU2WvTIDLaN/",
+      "verification": "",
+      "photo": "assets/img/bottles/sedley.webp"
+    },
+    {
+      "id": "guidance",
+      "model": "Guidance",
+      "brand": "Amouage",
+      "brandKnown": true,
+      "notes": [
+        "Тёплый",
+        "насыщенный",
+        "унисекс"
+      ],
+      "notesText": "Тёплый; насыщенный; унисекс",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DUVDMcbDVCk/",
+      "verification": "",
+      "photo": "assets/img/bottles/guidance.webp"
+    },
+    {
+      "id": "symphony",
+      "model": "Symphony",
+      "brand": "Louis Vuitton",
+      "brandKnown": true,
+      "notes": [
+        "Гармоничный цитрусовый профиль"
+      ],
+      "notesText": "Гармоничный цитрусовый профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DUSYlXiDXv7/",
+      "verification": "",
+      "photo": "assets/img/bottles/symphony.webp"
+    },
+    {
+      "id": "risvelium",
+      "model": "Risvelium",
+      "brand": "Orto Parisi",
+      "brandKnown": true,
+      "notes": [
+        "Землистый",
+        "животный",
+        "мускусный"
+      ],
+      "notesText": "Землистый; животный; мускусный",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DUKq6sRjc7s/",
+      "verification": "",
+      "photo": "assets/img/bottles/risvelium.webp"
+    },
+    {
+      "id": "virgin-island-water",
+      "model": "Virgin Island Water",
+      "brand": "Creed",
+      "brandKnown": true,
+      "notes": [
+        "Кокосовый",
+        "летний профиль"
+      ],
+      "notesText": "Кокосовый; летний профиль",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DR1O3UaDHGh/",
+      "verification": "",
+      "photo": "assets/img/bottles/virgin-island-water.webp"
+    },
+    {
+      "id": "terroni",
+      "model": "Terroni",
+      "brand": "Orto Parisi",
+      "brandKnown": true,
+      "notes": [
+        "Дымный",
+        "древесный",
+        "сладкий"
+      ],
+      "notesText": "Дымный; древесный; сладкий",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DRMTrhUDTKr/",
+      "verification": "",
+      "photo": "assets/img/bottles/terroni.webp"
+    },
+    {
+      "id": "tilia",
+      "model": "Tilia",
+      "brand": "Marc-Antoine Barrois",
+      "brandKnown": true,
+      "notes": [
+        "Липовый цвет",
+        "ваниль",
+        "древесные ноты"
+      ],
+      "notesText": "Липовый цвет; ваниль; древесные ноты",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOfcNm0jL98/",
+      "verification": "",
+      "photo": "assets/img/bottles/tilia.webp"
+    },
+    {
+      "id": "electric-cherry",
+      "model": "Electric Cherry",
+      "brand": "Tom Ford",
+      "brandKnown": true,
+      "notes": [
+        "Вишня",
+        "имбирь",
+        "жасмин",
+        "розовый перец"
+      ],
+      "notesText": "Вишня; имбирь; жасмин; розовый перец",
+      "volumes": [
+        "50 мл",
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOdBPPCjfiv/",
+      "verification": "",
+      "photo": "assets/img/bottles/electric-cherry.webp"
+    },
+    {
+      "id": "matsukita",
+      "model": "Matsukita",
+      "brand": "Clive Christian",
+      "brandKnown": true,
+      "notes": [
+        "Цитрусы",
+        "зелёный чай",
+        "цветочные оттенки"
+      ],
+      "notesText": "Цитрусы; зелёный чай; цветочные оттенки",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOaFs4FiDUZ/",
+      "verification": "",
+      "photo": "assets/img/bottles/matsukita.webp"
+    },
+    {
+      "id": "layton",
+      "model": "Layton",
+      "brand": "Parfums de Marly",
+      "brandKnown": true,
+      "notes": [
+        "Мужской аромат",
+        "древесно-фужерный профиль"
+      ],
+      "notesText": "Мужской аромат; древесно-фужерный профиль",
+      "volumes": [
+        "75 мл",
+        "125 мл",
+        "200 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOXgr9uCDg2/",
+      "verification": "",
+      "photo": "assets/img/bottles/layton.webp"
+    },
+    {
+      "id": "moonlight-in-heaven",
+      "model": "Moonlight in Heaven",
+      "brand": "Kilian",
+      "brandKnown": true,
+      "notes": [
+        "Летний",
+        "фруктово-цитрусовый профиль"
+      ],
+      "notesText": "Летний; фруктово-цитрусовый профиль",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOVTTwhjW4t/",
+      "verification": "",
+      "photo": "assets/img/bottles/moonlight-in-heaven.webp"
+    },
+    {
+      "id": "hanuman",
+      "model": "Hanuman",
+      "brand": "Boadicea the Victorious",
+      "brandKnown": true,
+      "notes": [
+        "Унисекс",
+        "восточный профиль"
+      ],
+      "notesText": "Унисекс; восточный профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOSwnoADGE7/",
+      "verification": "",
+      "photo": "assets/img/bottles/hanuman.webp"
+    },
+    {
+      "id": "meteore",
+      "model": "Météore",
+      "brand": "Louis Vuitton",
+      "brandKnown": true,
+      "notes": [
+        "Бергамот",
+        "мандарин",
+        "кардамон",
+        "перец"
+      ],
+      "notesText": "Бергамот; мандарин; кардамон; перец",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOP-jywDEY3/",
+      "verification": "",
+      "photo": "assets/img/bottles/meteore.webp"
+    },
+    {
+      "id": "tabac-28-miami",
+      "model": "Tabac 28 Miami",
+      "brand": "Le Labo",
+      "brandKnown": true,
+      "notes": [
+        "Табак",
+        "амбра",
+        "кедр"
+      ],
+      "notesText": "Табак; амбра; кедр",
+      "volumes": [
+        "50 мл",
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOOGGN8jFrd/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "no-10-desir-du-coeur",
+      "model": "No. 10 Désir du Coeur",
+      "brand": "Thomas Kosmala",
+      "brandKnown": true,
+      "notes": [
+        "Унисекс",
+        "амбра",
+        "мускус"
+      ],
+      "notesText": "Унисекс; амбра; мускус",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DF4hOZttYD6/",
+      "verification": "",
+      "photo": "assets/img/bottles/no-10-desir-du-coeur.webp"
+    },
+    {
+      "id": "oud-minerale",
+      "model": "Oud Minérale",
+      "brand": "Tom Ford",
+      "brandKnown": true,
+      "notes": [
+        "Уд",
+        "морские минералы",
+        "розовый перец",
+        "пихта",
+        "амбра"
+      ],
+      "notesText": "Уд; морские минералы; розовый перец; пихта; амбра",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DF13NbTN3Y6/",
+      "verification": "",
+      "photo": "assets/img/bottles/oud-minerale.webp"
+    },
+    {
+      "id": "pegasus",
+      "model": "Pegasus",
+      "brand": "Parfums de Marly",
+      "brandKnown": true,
+      "notes": [
+        "Мужской",
+        "фужерно-восточный"
+      ],
+      "notesText": "Мужской; фужерно-восточный",
+      "volumes": [
+        "75 мл",
+        "125 мл",
+        "200 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFzVx_OtfWF/",
+      "verification": "",
+      "photo": "assets/img/bottles/pegasus.webp"
+    },
+    {
+      "id": "chic-shaik-no-70",
+      "model": "Chic Shaik No. 70",
+      "brand": "Shaik",
+      "brandKnown": true,
+      "notes": [
+        "Мужской",
+        "древесно-восточный"
+      ],
+      "notesText": "Мужской; древесно-восточный",
+      "volumes": [
+        "80 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFw1Xpvt2b8/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "cosmic-cloud",
+      "model": "Cosmic Cloud",
+      "brand": "Louis Vuitton",
+      "brandKnown": true,
+      "notes": [
+        "Чёрная смородина",
+        "бергамот",
+        "пачули",
+        "мускус"
+      ],
+      "notesText": "Чёрная смородина; бергамот; пачули; мускус",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFuV3JNNRWh/",
+      "verification": "",
+      "photo": "assets/img/bottles/cosmic-cloud.webp"
+    },
+    {
+      "id": "aqua-media-cologne-forte",
+      "model": "Aqua Media Cologne Forte",
+      "brand": "Maison Francis Kurkdjian",
+      "brandKnown": true,
+      "notes": [
+        "Свежий цитрусовый профиль"
+      ],
+      "notesText": "Свежий цитрусовый профиль",
+      "volumes": [
+        "70 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFpEsa-tFIW/",
+      "verification": "",
+      "photo": "assets/img/bottles/aqua-media-cologne-forte.webp"
+    },
+    {
+      "id": "spell-on-you",
+      "model": "Spell On You",
+      "brand": "Louis Vuitton",
+      "brandKnown": true,
+      "notes": [
+        "Фиалка",
+        "ирис",
+        "роза"
+      ],
+      "notesText": "Фиалка; ирис; роза",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFmhzKmNl-B/",
+      "verification": "",
+      "photo": "assets/img/bottles/spell-on-you.webp"
+    },
+    {
+      "id": "dionisio",
+      "model": "Dionisio",
+      "brand": "Tiziana Terenzi",
+      "brandKnown": true,
+      "notes": [
+        "Мускусный",
+        "цветочный профиль"
+      ],
+      "notesText": "Мускусный; цветочный профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFj9ItSttFv/",
+      "verification": "",
+      "photo": "assets/img/bottles/dionisio.webp"
+    },
+    {
+      "id": "paragon",
+      "model": "Paragon",
+      "brand": "Initio",
+      "brandKnown": true,
+      "notes": [
+        "Пряный",
+        "древесный профиль"
+      ],
+      "notesText": "Пряный; древесный профиль",
+      "volumes": [
+        "90 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFheT1jNr-F/",
+      "verification": "",
+      "photo": "assets/img/bottles/paragon.webp"
+    },
+    {
+      "id": "oud-maracuja",
+      "model": "Oud Maracuja",
+      "brand": "Orientica",
+      "brandKnown": true,
+      "notes": [
+        "Маракуйя",
+        "уд",
+        "восточный профиль"
+      ],
+      "notesText": "Маракуйя; уд; восточный профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFeYUy5Id0x/",
+      "verification": "Бренд указан так в подписи",
+      "photo": ""
+    },
+    {
+      "id": "the-hedonist",
+      "model": "The Hedonist",
+      "brand": "Ex Nihilo",
+      "brandKnown": true,
+      "notes": [
+        "Цитрусовый",
+        "древесный профиль"
+      ],
+      "notesText": "Цитрусовый; древесный профиль",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFcQi2lt0tb/",
+      "verification": "",
+      "photo": "assets/img/bottles/the-hedonist.webp"
+    },
+    {
+      "id": "carmina",
+      "model": "Carmina",
+      "brand": "Creed",
+      "brandKnown": true,
+      "notes": [
+        "Вишня",
+        "шафран",
+        "майская роза",
+        "пачули"
+      ],
+      "notesText": "Вишня; шафран; майская роза; пачули",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFahEKxtyAM/",
+      "verification": "",
+      "photo": "assets/img/bottles/carmina.webp"
+    },
+    {
+      "id": "apex",
+      "model": "Apex",
+      "brand": "Roja Parfums",
+      "brandKnown": true,
+      "notes": [
+        "Зелёный",
+        "древесный профиль"
+      ],
+      "notesText": "Зелёный; древесный профиль",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DER2oLlNlfb/",
+      "verification": "",
+      "photo": "assets/img/bottles/apex.webp"
+    },
+    {
+      "id": "elysium-pour-homme",
+      "model": "Elysium Pour Homme",
+      "brand": "Roja Parfums",
+      "brandKnown": true,
+      "notes": [
+        "Цитрусы",
+        "тмин",
+        "артемизия",
+        "гальбанум"
+      ],
+      "notesText": "Цитрусы; тмин; артемизия; гальбанум",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DEKLnSWOnhE/",
+      "verification": "",
+      "photo": "assets/img/bottles/elysium-pour-homme.webp"
+    },
+    {
+      "id": "alexandria-ii",
+      "model": "Alexandria II",
+      "brand": "Xerjoff",
+      "brandKnown": true,
+      "notes": [
+        "Восточный древесный профиль"
+      ],
+      "notesText": "Восточный древесный профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DEE_vZjOME5/",
+      "verification": "",
+      "photo": "assets/img/bottles/alexandria-ii.webp"
+    },
+    {
+      "id": "mango-skin",
+      "model": "Mango Skin",
+      "brand": "Memo Paris",
+      "brandKnown": true,
+      "notes": [
+        "Фруктовый",
+        "манго"
+      ],
+      "notesText": "Фруктовый; манго",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DCGcHKjs23P/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "italian-leather",
+      "model": "Italian Leather",
+      "brand": "Memo Paris",
+      "brandKnown": true,
+      "notes": [
+        "Кожа",
+        "древесные и фруктовые акценты"
+      ],
+      "notesText": "Кожа; древесные и фруктовые акценты",
+      "volumes": [
+        "75 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DCD1DOHIwYQ/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "ombre-leather",
+      "model": "Ombre Leather",
+      "brand": "Tom Ford",
+      "brandKnown": true,
+      "notes": [
+        "Кожаный",
+        "гладкий",
+        "обволакивающий"
+      ],
+      "notesText": "Кожаный; гладкий; обволакивающий",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DB59MfiOo1g/",
+      "verification": "",
+      "photo": "assets/img/bottles/ombre-leather.webp"
+    },
+    {
+      "id": "gypsy-water",
+      "model": "Gypsy Water",
+      "brand": "Byredo",
+      "brandKnown": true,
+      "notes": [
+        "Древесный",
+        "свободный профиль"
+      ],
+      "notesText": "Древесный; свободный профиль",
+      "volumes": [
+        "50 мл",
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DB0yszAINmp/",
+      "verification": "",
+      "photo": "assets/img/bottles/gypsy-water.webp"
+    },
+    {
+      "id": "tuscan-leather",
+      "model": "Tuscan Leather",
+      "brand": "Tom Ford",
+      "brandKnown": true,
+      "notes": [
+        "Кожаный",
+        "унисекс"
+      ],
+      "notesText": "Кожаный; унисекс",
+      "volumes": [
+        "50 мл",
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C_Ah_glObNX/",
+      "verification": "",
+      "photo": "assets/img/bottles/tuscan-leather.webp"
+    },
+    {
+      "id": "the-tragedy-of-lord-george",
+      "model": "The Tragedy of Lord George",
+      "brand": "Penhaligon's",
+      "brandKnown": true,
+      "notes": [
+        "Древесный",
+        "пряный профиль"
+      ],
+      "notesText": "Древесный; пряный профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C9oAV9di8cM/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "straight-to-heaven",
+      "model": "Straight to Heaven",
+      "brand": "Kilian",
+      "brandKnown": true,
+      "notes": [
+        "Пряный",
+        "древесный"
+      ],
+      "notesText": "Пряный; древесный",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C9iMTguOpRf/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "falcon-leather",
+      "model": "Falcon Leather",
+      "brand": "Matière Première",
+      "brandKnown": true,
+      "notes": [
+        "Кожаный профиль"
+      ],
+      "notesText": "Кожаный профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C9Ec23GCQOq/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "matcha-meditation",
+      "model": "Matcha Meditation",
+      "brand": "Maison Margiela Replica",
+      "brandKnown": true,
+      "notes": [
+        "Матча",
+        "сладкий чайный профиль"
+      ],
+      "notesText": "Матча; сладкий чайный профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C9CzEgWINkI/",
+      "verification": "",
+      "photo": "assets/img/bottles/matcha-meditation.webp"
+    },
+    {
+      "id": "delina",
+      "model": "Delina",
+      "brand": "Parfums de Marly",
+      "brandKnown": true,
+      "notes": [
+        "Цветочно-фруктовый профиль"
+      ],
+      "notesText": "Цветочно-фруктовый профиль",
+      "volumes": [
+        "30 мл",
+        "75 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C9B6cKSidFw/",
+      "verification": "",
+      "photo": "assets/img/bottles/delina.webp"
+    },
+    {
+      "id": "percival",
+      "model": "Percival",
+      "brand": "Parfums de Marly",
+      "brandKnown": true,
+      "notes": [
+        "Свежий",
+        "высокая проекция"
+      ],
+      "notesText": "Свежий; высокая проекция",
+      "volumes": [
+        "75 мл",
+        "125 мл",
+        "200 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C9Avi5SMuER/",
+      "verification": "",
+      "photo": "assets/img/bottles/percival.webp"
+    },
+    {
+      "id": "blue-talisman",
+      "model": "Blue Talisman",
+      "brand": "Ex Nihilo",
+      "brandKnown": true,
+      "notes": [
+        "Фруктовый",
+        "цветочный профиль"
+      ],
+      "notesText": "Фруктовый; цветочный профиль",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8_ob_fsLtu/",
+      "verification": "",
+      "photo": "assets/img/bottles/blue-talisman.webp"
+    },
+    {
+      "id": "ombre-nomade",
+      "model": "Ombre Nomade",
+      "brand": "Louis Vuitton",
+      "brandKnown": true,
+      "notes": [
+        "Кожа",
+        "уд"
+      ],
+      "notesText": "Кожа; уд",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C82gBIsupPQ/",
+      "verification": "",
+      "photo": "assets/img/bottles/ombre-nomade.webp"
+    },
+    {
+      "id": "the-blazing-mr-sam",
+      "model": "The Blazing Mr Sam",
+      "brand": "Penhaligon's",
+      "brandKnown": true,
+      "notes": [
+        "Древесный",
+        "пряный профиль"
+      ],
+      "notesText": "Древесный; пряный профиль",
+      "volumes": [
+        "75 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8y9WKbMly4/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "saks-new-york-oud",
+      "model": "Saks New York Oud",
+      "brand": "Bond No. 9",
+      "brandKnown": true,
+      "notes": [
+        "Удовый",
+        "унисекс"
+      ],
+      "notesText": "Удовый; унисекс",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8tlkqYsQWV/",
+      "verification": "",
+      "photo": "assets/img/bottles/saks-new-york-oud.webp"
+    },
+    {
+      "id": "dancing-queen",
+      "model": "Dancing Queen",
+      "brand": "HFC",
+      "brandKnown": true,
+      "notes": [
+        "Фруктовый",
+        "цветочный профиль"
+      ],
+      "notesText": "Фруктовый; цветочный профиль",
+      "volumes": [
+        "75 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8m_yCyslP_/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "l-homme-a-la-rose",
+      "model": "L'Homme à la Rose",
+      "brand": "Maison Francis Kurkdjian",
+      "brandKnown": true,
+      "notes": [
+        "Свежий",
+        "зелёный",
+        "роза"
+      ],
+      "notesText": "Свежий; зелёный; роза",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8d_da9MyIH/",
+      "verification": "",
+      "photo": "assets/img/bottles/l-homme-a-la-rose.webp"
+    },
+    {
+      "id": "gentle-fluidity-silver",
+      "model": "Gentle Fluidity Silver",
+      "brand": "Maison Francis Kurkdjian",
+      "brandKnown": true,
+      "notes": [
+        "Свежий",
+        "ароматический профиль"
+      ],
+      "notesText": "Свежий; ароматический профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8czCAsu1PA/",
+      "verification": "",
+      "photo": "assets/img/bottles/gentle-fluidity-silver.webp"
+    },
+    {
+      "id": "roses-musk",
+      "model": "Roses Musk",
+      "brand": "Montale",
+      "brandKnown": true,
+      "notes": [
+        "Роза",
+        "мускус"
+      ],
+      "notesText": "Роза; мускус",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8Y5vAQMoxf/",
+      "verification": "",
+      "photo": "assets/img/bottles/roses-musk.webp"
+    },
+    {
+      "id": "cedrat-boise",
+      "model": "Cedrat Boise",
+      "brand": "Mancera",
+      "brandKnown": true,
+      "notes": [
+        "Фруктовый",
+        "цитрусовый",
+        "древесный"
+      ],
+      "notesText": "Фруктовый; цитрусовый; древесный",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8YAjt0iEiU/",
+      "verification": "",
+      "photo": "assets/img/bottles/cedrat-boise.webp"
+    },
+    {
+      "id": "gumin",
+      "model": "Gumin",
+      "brand": "Tiziana Terenzi",
+      "brandKnown": true,
+      "notes": [
+        "Фруктовый",
+        "древесный профиль"
+      ],
+      "notesText": "Фруктовый; древесный профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8SRWveMoat/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "california-dream",
+      "model": "California Dream",
+      "brand": "Louis Vuitton",
+      "brandKnown": true,
+      "notes": [
+        "Цитрусовый",
+        "мягкий древесный профиль"
+      ],
+      "notesText": "Цитрусовый; мягкий древесный профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8RWk7nswiZ/",
+      "verification": "",
+      "photo": "assets/img/bottles/california-dream.webp"
+    },
+    {
+      "id": "montabaco",
+      "model": "Montabaco",
+      "brand": "Ormonde Jayne",
+      "brandKnown": true,
+      "notes": [
+        "Унисекс",
+        "табачно-древесный профиль"
+      ],
+      "notesText": "Унисекс; табачно-древесный профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8PKeSlihU6/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "devil-s-intrigue",
+      "model": "Devil's Intrigue",
+      "brand": "HFC",
+      "brandKnown": true,
+      "notes": [
+        "Сладкий",
+        "фруктовый профиль"
+      ],
+      "notesText": "Сладкий; фруктовый профиль",
+      "volumes": [
+        "75 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8MonhDiAKS/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "grand-soir",
+      "model": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian",
+      "brandKnown": true,
+      "notes": [
+        "Амбровый",
+        "тёплый"
+      ],
+      "notesText": "Амбровый; тёплый",
+      "volumes": [
+        "70 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8MeJfqsQgt/",
+      "verification": "",
+      "photo": "assets/img/bottles/grand-soir.webp"
+    },
+    {
+      "id": "reflection-man",
+      "model": "Reflection Man",
+      "brand": "Amouage",
+      "brandKnown": true,
+      "notes": [
+        "Жасмин",
+        "древесные ноты"
+      ],
+      "notesText": "Жасмин; древесные ноты",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8HZD88sxNl/",
+      "verification": "",
+      "photo": "assets/img/bottles/reflection-man.webp"
+    },
+    {
+      "id": "tygar",
+      "model": "Tygar",
+      "brand": "Bvlgari",
+      "brandKnown": true,
+      "notes": [
+        "Цитрусовый",
+        "амбровый"
+      ],
+      "notesText": "Цитрусовый; амбровый",
+      "volumes": [
+        "30 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C5yXVJ0sUVU/",
+      "verification": "",
+      "photo": "assets/img/bottles/tygar.webp"
+    },
+    {
+      "id": "aventus-absolu",
+      "model": "Aventus Absolu",
+      "brand": "Creed",
+      "brandKnown": true,
+      "notes": [
+        "Свежий",
+        "насыщенный"
+      ],
+      "notesText": "Свежий; насыщенный",
+      "volumes": [
+        "50 мл",
+        "75 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C5RCPxGiWe2/",
+      "verification": "",
+      "photo": "assets/img/bottles/aventus-absolu.webp"
+    },
+    {
+      "id": "addictive-vibration",
+      "model": "Addictive Vibration",
+      "brand": "Initio",
+      "brandKnown": true,
+      "notes": [
+        "Апельсиновый цвет",
+        "мёд"
+      ],
+      "notesText": "Апельсиновый цвет; мёд",
+      "volumes": [
+        "90 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C4m2LJjoIhN/",
+      "verification": "",
+      "photo": "assets/img/bottles/addictive-vibration.webp"
+    },
+    {
+      "id": "black-orchid",
+      "model": "Black Orchid",
+      "brand": "Tom Ford",
+      "brandKnown": true,
+      "notes": [
+        "Восточно-цветочный профиль"
+      ],
+      "notesText": "Восточно-цветочный профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C3l-e36oHNC/",
+      "verification": "",
+      "photo": "assets/img/bottles/black-orchid.webp"
+    },
+    {
+      "id": "oud-wood",
+      "model": "Oud Wood",
+      "brand": "Tom Ford",
+      "brandKnown": true,
+      "notes": [
+        "Уд",
+        "древесные ноты"
+      ],
+      "notesText": "Уд; древесные ноты",
+      "volumes": [
+        "50 мл",
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C3ilIZJL-xW/",
+      "verification": "",
+      "photo": "assets/img/bottles/oud-wood.webp"
+    },
+    {
+      "id": "eyes-closed",
+      "model": "Eyes Closed",
+      "brand": "Byredo",
+      "brandKnown": true,
+      "notes": [
+        "Пряный",
+        "древесный профиль"
+      ],
+      "notesText": "Пряный; древесный профиль",
+      "volumes": [
+        "50 мл",
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C3fUdEgsgMl/",
+      "verification": "",
+      "photo": "assets/img/bottles/eyes-closed.webp"
+    },
+    {
+      "id": "cherry-smoke",
+      "model": "Cherry Smoke",
+      "brand": "Tom Ford",
+      "brandKnown": true,
+      "notes": [
+        "Вишня",
+        "шафран",
+        "кожа",
+        "османтус"
+      ],
+      "notesText": "Вишня; шафран; кожа; османтус",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C3YZ9U3LW_m/",
+      "verification": "",
+      "photo": "assets/img/bottles/cherry-smoke.webp"
+    },
+    {
+      "id": "her-majesty-the-oud",
+      "model": "Her Majesty the Oud",
+      "brand": "Atkinsons",
+      "brandKnown": true,
+      "notes": [
+        "Уд",
+        "дымные",
+        "древесные ноты"
+      ],
+      "notesText": "Уд; дымные; древесные ноты",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C3VrzbWsdF1/",
+      "verification": "",
+      "photo": "assets/img/bottles/her-majesty-the-oud.webp"
+    },
+    {
+      "id": "afternoon-swim",
+      "model": "Afternoon Swim",
+      "brand": "Louis Vuitton",
+      "brandKnown": true,
+      "notes": [
+        "Цитрусовый",
+        "свежий профиль"
+      ],
+      "notesText": "Цитрусовый; свежий профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C3LTXxuMBju/",
+      "verification": "",
+      "photo": "assets/img/bottles/afternoon-swim.webp"
+    },
+    {
+      "id": "woman-in-gold",
+      "model": "Woman in Gold",
+      "brand": "Kilian",
+      "brandKnown": true,
+      "notes": [
+        "Цветочный",
+        "амбровый профиль"
+      ],
+      "notesText": "Цветочный; амбровый профиль",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C3JpRlFIbAq/",
+      "verification": "",
+      "photo": "assets/img/bottles/woman-in-gold.webp"
+    },
+    {
+      "id": "lost-cherry",
+      "model": "Lost Cherry",
+      "brand": "Tom Ford",
+      "brandKnown": true,
+      "notes": [
+        "Вишня",
+        "миндаль",
+        "сладкий профиль"
+      ],
+      "notesText": "Вишня; миндаль; сладкий профиль",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C25Rn9NM-Aw/",
+      "verification": "",
+      "photo": "assets/img/bottles/lost-cherry.webp"
+    },
+    {
+      "id": "petit-matin",
+      "model": "Petit Matin",
+      "brand": "Maison Francis Kurkdjian",
+      "brandKnown": true,
+      "notes": [
+        "Лимон",
+        "лаванда",
+        "свежий профиль"
+      ],
+      "notesText": "Лимон; лаванда; свежий профиль",
+      "volumes": [
+        "70 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C2xqs2KLMdo/",
+      "verification": "",
+      "photo": "assets/img/bottles/petit-matin.webp"
+    },
+    {
+      "id": "love-don-t-be-shy",
+      "model": "Love Don't Be Shy",
+      "brand": "Kilian",
+      "brandKnown": true,
+      "notes": [
+        "Сладкий",
+        "пудровый",
+        "цветочный"
+      ],
+      "notesText": "Сладкий; пудровый; цветочный",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C2fqv4bLesU/",
+      "verification": "Название в подписи передано русским переводом",
+      "photo": "assets/img/bottles/love-don-t-be-shy.webp"
+    },
+    {
+      "id": "apres-l-amour-no-4",
+      "model": "Apres L'Amour No. 4",
+      "brand": "Thomas Kosmala",
+      "brandKnown": true,
+      "notes": [
+        "Фужерно-древесный профиль"
+      ],
+      "notesText": "Фужерно-древесный профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C2Pxav5IRA7/",
+      "verification": "",
+      "photo": "assets/img/bottles/apres-l-amour-no-4.webp"
+    },
+    {
+      "id": "bukhoor-no-9",
+      "model": "Bukhoor No. 9",
+      "brand": "Thomas Kosmala",
+      "brandKnown": true,
+      "notes": [
+        "Мускус",
+        "шафран"
+      ],
+      "notesText": "Мускус; шафран",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C2Pu05boPOJ/",
+      "verification": "",
+      "photo": "assets/img/bottles/bukhoor-no-9.webp"
+    },
+    {
+      "id": "promise",
+      "model": "Promise",
+      "brand": "Amouage",
+      "brandKnown": true,
+      "notes": [
+        "Яблоко",
+        "розовый перец",
+        "пряный профиль"
+      ],
+      "notesText": "Яблоко; розовый перец; пряный профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C2Fi5XHsk1d/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "iberian-leather",
+      "model": "Iberian Leather",
+      "brand": "Memo Paris",
+      "brandKnown": true,
+      "notes": [
+        "Кожаный",
+        "пряный"
+      ],
+      "notesText": "Кожаный; пряный",
+      "volumes": [
+        "75 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C14ZrAmMpAC/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "oligarch",
+      "model": "Oligarch",
+      "brand": "Roja Parfums",
+      "brandKnown": true,
+      "notes": [
+        "Мужской",
+        "древесный профиль"
+      ],
+      "notesText": "Мужской; древесный профиль",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C1wdOArrjSC/",
+      "verification": "",
+      "photo": "assets/img/bottles/oligarch.webp"
+    },
+    {
+      "id": "fan-your-flames",
+      "model": "Fan Your Flames",
+      "brand": "Nishane",
+      "brandKnown": true,
+      "notes": [
+        "Табачный",
+        "сладкий профиль"
+      ],
+      "notesText": "Табачный; сладкий профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0_FKmeMdhe/",
+      "verification": "",
+      "photo": "assets/img/bottles/fan-your-flames.webp"
+    },
+    {
+      "id": "opulent-blue-classic-no-77",
+      "model": "Opulent Blue / Classic No. 77",
+      "brand": "Shaik",
+      "brandKnown": true,
+      "notes": [
+        "Восточный",
+        "мужской профиль"
+      ],
+      "notesText": "Восточный; мужской профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C00jE84Ium9/",
+      "verification": "В других публикациях назван Opulent Shaik Classic No. 77",
+      "photo": ""
+    },
+    {
+      "id": "delina-exclusif",
+      "model": "Delina Exclusif",
+      "brand": "Parfums de Marly",
+      "brandKnown": true,
+      "notes": [
+        "Цветочно-фруктовый профиль"
+      ],
+      "notesText": "Цветочно-фруктовый профиль",
+      "volumes": [
+        "75 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0y5WNJs4wt/",
+      "verification": "",
+      "photo": "assets/img/bottles/delina-exclusif.webp"
+    },
+    {
+      "id": "poja-pour-homme",
+      "model": "Poja Pour Homme",
+      "brand": "",
+      "brandKnown": false,
+      "notes": [],
+      "notesText": "",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0qs3RYryBw/",
+      "verification": "Бренд не подтверждён в подписи",
+      "photo": ""
+    },
+    {
+      "id": "b683",
+      "model": "B683",
+      "brand": "Marc-Antoine Barrois",
+      "brandKnown": true,
+      "notes": [
+        "Кожа",
+        "шафран",
+        "пряные ноты"
+      ],
+      "notesText": "Кожа; шафран; пряные ноты",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0pGsj-rBqs/",
+      "verification": "",
+      "photo": "assets/img/bottles/b683.webp"
+    },
+    {
+      "id": "bois-imperial",
+      "model": "Bois Impérial",
+      "brand": "",
+      "brandKnown": false,
+      "notes": [
+        "Древесный",
+        "пряный профиль"
+      ],
+      "notesText": "Древесный; пряный профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0iDSEao4Zs/",
+      "verification": "Подпись ставит под вопрос Zara; бренд не подтверждён ею",
+      "photo": ""
+    },
+    {
+      "id": "baccarat-rouge-540",
+      "model": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian",
+      "brandKnown": true,
+      "notes": [
+        "Амбровый",
+        "цветочно-древесный"
+      ],
+      "notesText": "Амбровый; цветочно-древесный",
+      "volumes": [
+        "70 мл",
+        "200 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0mhEkQMR8p/",
+      "verification": "",
+      "photo": "assets/img/bottles/baccarat-rouge-540.webp"
+    },
+    {
+      "id": "naxos",
+      "model": "Naxos",
+      "brand": "Xerjoff",
+      "brandKnown": true,
+      "notes": [
+        "Цитрусовый",
+        "табачный",
+        "медовый"
+      ],
+      "notesText": "Цитрусовый; табачный; медовый",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0FO1o1L7y1/",
+      "verification": "",
+      "photo": "assets/img/bottles/naxos.webp"
+    },
+    {
+      "id": "mefisto",
+      "model": "Mefisto",
+      "brand": "Xerjoff",
+      "brandKnown": true,
+      "notes": [
+        "Цитрусовый",
+        "свежий профиль"
+      ],
+      "notesText": "Цитрусовый; свежий профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0Cqc8ZrmnL/",
+      "verification": "",
+      "photo": "assets/img/bottles/mefisto.webp"
+    },
+    {
+      "id": "oud-for-happiness",
+      "model": "Oud for Happiness",
+      "brand": "Initio",
+      "brandKnown": true,
+      "notes": [
+        "Имбирь",
+        "цитрус",
+        "лакрица",
+        "ваниль"
+      ],
+      "notesText": "Имбирь; цитрус; лакрица; ваниль",
+      "volumes": [
+        "90 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Cz-eWMFoVm-/",
+      "verification": "",
+      "photo": "assets/img/bottles/oud-for-happiness.webp"
+    },
+    {
+      "id": "uden",
+      "model": "Uden",
+      "brand": "Xerjoff",
+      "brandKnown": true,
+      "notes": [
+        "Цитрусовый",
+        "древесный профиль"
+      ],
+      "notesText": "Цитрусовый; древесный профиль",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Cz-dXJDIscn/",
+      "verification": "",
+      "photo": "assets/img/bottles/uden.webp"
+    },
+    {
+      "id": "l-immensite",
+      "model": "L'Immensité",
+      "brand": "Louis Vuitton",
+      "brandKnown": true,
+      "notes": [
+        "Имбирь",
+        "цитрусовый профиль"
+      ],
+      "notesText": "Имбирь; цитрусовый профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Cz5ylvksToQ/",
+      "verification": "",
+      "photo": "assets/img/bottles/l-immensite.webp"
+    },
+    {
+      "id": "wood-sage-sea-salt",
+      "model": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London",
+      "brandKnown": true,
+      "notes": [
+        "Морской",
+        "древесный профиль"
+      ],
+      "notesText": "Морской; древесный профиль",
+      "volumes": [
+        "50 мл",
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Czp-z_jrp35/",
+      "verification": "",
+      "photo": "assets/img/bottles/wood-sage-sea-salt.webp"
+    },
+    {
+      "id": "opus-vii",
+      "model": "Opus VII",
+      "brand": "Amouage",
+      "brandKnown": true,
+      "notes": [
+        "Восточный",
+        "древесный профиль"
+      ],
+      "notesText": "Восточный; древесный профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CznPLrAI1kg/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "irish-leather",
+      "model": "Irish Leather",
+      "brand": "Memo Paris",
+      "brandKnown": true,
+      "notes": [
+        "Кожаный",
+        "зелёные ноты"
+      ],
+      "notesText": "Кожаный; зелёные ноты",
+      "volumes": [
+        "75 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Czkuo8voMXW/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "french-leather",
+      "model": "French Leather",
+      "brand": "Memo Paris",
+      "brandKnown": true,
+      "notes": [
+        "Кожаный",
+        "цитрусовый"
+      ],
+      "notesText": "Кожаный; цитрусовый",
+      "volumes": [
+        "75 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Czhtrx0IaTP/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "blue-sapphire",
+      "model": "Blue Sapphire",
+      "brand": "Boadicea the Victorious",
+      "brandKnown": true,
+      "notes": [
+        "Унисекс",
+        "восточный профиль"
+      ],
+      "notesText": "Унисекс; восточный профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzhtAFcI0pE/",
+      "verification": "",
+      "photo": "assets/img/bottles/blue-sapphire.webp"
+    },
+    {
+      "id": "opera",
+      "model": "Opera",
+      "brand": "Sospiro",
+      "brandKnown": true,
+      "notes": [
+        "Цветочный",
+        "восточный"
+      ],
+      "notesText": "Цветочный; восточный",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzhrtJnoyMz/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "black-afgano",
+      "model": "Black Afgano",
+      "brand": "Nasomatto",
+      "brandKnown": true,
+      "notes": [],
+      "notesText": "",
+      "volumes": [
+        "30 мл",
+        "125 мл",
+        "250 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Czft95sIjVl/",
+      "verification": "В подписи явно указаны 30 мл; 125 мл; 250 мл",
+      "photo": "assets/img/bottles/black-afgano.webp"
+    },
+    {
+      "id": "black-pepper-amber-neroli",
+      "model": "Black Pepper & Amber, Neroli",
+      "brand": "Zielinski & Rozen",
+      "brandKnown": true,
+      "notes": [],
+      "notesText": "",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzdQorkLAUZ/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "cosmos-flower",
+      "model": "Cosmos Flower",
+      "brand": "Clive Christian",
+      "brandKnown": true,
+      "notes": [
+        "Цветочный",
+        "сладкий профиль"
+      ],
+      "notesText": "Цветочный; сладкий профиль",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzYlbJMseDX/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "pomegranate-noir",
+      "model": "Pomegranate Noir",
+      "brand": "Jo Malone London",
+      "brandKnown": true,
+      "notes": [],
+      "notesText": "",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CznPrpBIenh/",
+      "verification": "Объём в подписи указан без единицы и не считается подтверждённым.",
+      "photo": "assets/img/bottles/pomegranate-noir.webp"
+    },
+    {
+      "id": "ensemble",
+      "model": "Ensemble",
+      "brand": "Sospiro",
+      "brandKnown": true,
+      "notes": [
+        "Цитрусовый",
+        "древесный",
+        "амбровый профиль"
+      ],
+      "notesText": "Цитрусовый; древесный; амбровый профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzVcM6EsA01/",
+      "verification": "",
+      "photo": "assets/img/bottles/ensemble.webp"
+    },
+    {
+      "id": "rouge-malachite",
+      "model": "Rouge Malachite",
+      "brand": "Armani Privé",
+      "brandKnown": true,
+      "notes": [
+        "Цветочный",
+        "восточный профиль"
+      ],
+      "notesText": "Цветочный; восточный профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzUxvE6oGXo/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "tobacco-vanille",
+      "model": "Tobacco Vanille",
+      "brand": "Tom Ford",
+      "brandKnown": true,
+      "notes": [
+        "Табак",
+        "ваниль",
+        "специи"
+      ],
+      "notesText": "Табак; ваниль; специи",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzT5bn1sEgw/",
+      "verification": "",
+      "photo": "assets/img/bottles/tobacco-vanille.webp"
+    },
+    {
+      "id": "aventus-for-her",
+      "model": "Aventus for Her",
+      "brand": "Creed",
+      "brandKnown": true,
+      "notes": [
+        "Фруктовый",
+        "цветочный профиль"
+      ],
+      "notesText": "Фруктовый; цветочный профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzRGG_KMnz4/",
+      "verification": "",
+      "photo": "assets/img/bottles/aventus-for-her.webp"
+    },
+    {
+      "id": "lust-in-paradise",
+      "model": "Lust in Paradise",
+      "brand": "Ex Nihilo",
+      "brandKnown": true,
+      "notes": [
+        "Цветочный",
+        "фруктовый профиль"
+      ],
+      "notesText": "Цветочный; фруктовый профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzQQOpRoX_2/",
+      "verification": "",
+      "photo": "assets/img/bottles/lust-in-paradise.webp"
+    },
+    {
+      "id": "angel-s-share",
+      "model": "Angel's Share",
+      "brand": "Kilian",
+      "brandKnown": true,
+      "notes": [
+        "Коньяк",
+        "корица",
+        "ваниль"
+      ],
+      "notesText": "Коньяк; корица; ваниль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzOVqDDrvQi/",
+      "verification": "",
+      "photo": "assets/img/bottles/angel-s-share.webp"
+    },
+    {
+      "id": "dolce-amalfi",
+      "model": "Dolce Amalfi",
+      "brand": "Xerjoff",
+      "brandKnown": true,
+      "notes": [
+        "Фруктовый",
+        "пряный профиль"
+      ],
+      "notesText": "Фруктовый; пряный профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzJrG8ULnW8/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "fleur-narcotique",
+      "model": "Fleur Narcotique",
+      "brand": "Ex Nihilo",
+      "brandKnown": true,
+      "notes": [
+        "Цветочно-фруктовый"
+      ],
+      "notesText": "Цветочно-фруктовый",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzDZyJjMFq5/",
+      "verification": "",
+      "photo": "assets/img/bottles/fleur-narcotique.webp"
+    },
+    {
+      "id": "blessed-baraka",
+      "model": "Blessed Baraka",
+      "brand": "Initio",
+      "brandKnown": true,
+      "notes": [
+        "Мускус",
+        "сандал",
+        "сладкий профиль"
+      ],
+      "notesText": "Мускус; сандал; сладкий профиль",
+      "volumes": [
+        "90 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzAxKn5MdKo/",
+      "verification": "",
+      "photo": "assets/img/bottles/blessed-baraka.webp"
+    },
+    {
+      "id": "layla",
+      "model": "Layla",
+      "brand": "Xerjoff",
+      "brandKnown": true,
+      "notes": [
+        "Тёмный",
+        "пряный профиль"
+      ],
+      "notesText": "Тёмный; пряный профиль",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzAAYdSIESX/",
+      "verification": "",
+      "photo": "assets/img/bottles/layla.webp"
+    },
+    {
+      "id": "molecule-01-black-tea",
+      "model": "Molecule 01 + Black Tea",
+      "brand": "Escentric Molecules",
+      "brandKnown": true,
+      "notes": [
+        "Роза",
+        "кедр",
+        "чёрный чай"
+      ],
+      "notesText": "Роза; кедр; чёрный чай",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Cx99RgUrOly/",
+      "verification": "",
+      "photo": "assets/img/bottles/molecule-01-black-tea.webp"
+    },
+    {
+      "id": "green-irish-tweed",
+      "model": "Green Irish Tweed",
+      "brand": "Creed",
+      "brandKnown": true,
+      "notes": [
+        "Зелёный",
+        "свежий фужерный профиль"
+      ],
+      "notesText": "Зелёный; свежий фужерный профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CxVdUt4IRW9/",
+      "verification": "",
+      "photo": "assets/img/bottles/green-irish-tweed.webp"
+    },
+    {
+      "id": "chergui",
+      "model": "Chergui",
+      "brand": "Serge Lutens",
+      "brandKnown": true,
+      "notes": [
+        "Табак",
+        "мёд",
+        "амбра"
+      ],
+      "notesText": "Табак; мёд; амбра",
+      "volumes": [
+        "50 мл",
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CxVJRmdIaYF/",
+      "verification": "",
+      "photo": "assets/img/bottles/chergui.webp"
+    },
+    {
+      "id": "marijuana",
+      "model": "Marijuana",
+      "brand": "Byredo",
+      "brandKnown": true,
+      "notes": [
+        "Древесный",
+        "дымный профиль"
+      ],
+      "notesText": "Древесный; дымный профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CxBPr3hI2eg/",
+      "verification": "Название передано так в подписи; точное официальное наименование не подтверждено",
+      "photo": ""
+    },
+    {
+      "id": "black-opium",
+      "model": "Black Opium",
+      "brand": "Yves Saint Laurent",
+      "brandKnown": true,
+      "notes": [
+        "Восточно-гурманский профиль"
+      ],
+      "notesText": "Восточно-гурманский профиль",
+      "volumes": [
+        "150 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwlovSXIMJ_/",
+      "verification": "",
+      "photo": "assets/img/bottles/black-opium.webp"
+    },
+    {
+      "id": "interlude-man",
+      "model": "Interlude Man",
+      "brand": "Amouage",
+      "brandKnown": true,
+      "notes": [
+        "Дымный",
+        "смолистый",
+        "древесный"
+      ],
+      "notesText": "Дымный; смолистый; древесный",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwipkATIehV/",
+      "verification": "",
+      "photo": "assets/img/bottles/interlude-man.webp"
+    },
+    {
+      "id": "interlude-woman",
+      "model": "Interlude Woman",
+      "brand": "Amouage",
+      "brandKnown": true,
+      "notes": [
+        "Цитрус",
+        "имбирь",
+        "пряности",
+        "ладан"
+      ],
+      "notesText": "Цитрус; имбирь; пряности; ладан",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Cwg_v1VoGll/",
+      "verification": "",
+      "photo": "assets/img/bottles/interlude-woman.webp"
+    },
+    {
+      "id": "amber-aoud",
+      "model": "Amber Aoud",
+      "brand": "Roja Parfums",
+      "brandKnown": true,
+      "notes": [
+        "Восточный",
+        "пряный"
+      ],
+      "notesText": "Восточный; пряный",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Cwg98ZBIL4h/",
+      "verification": "",
+      "photo": "assets/img/bottles/amber-aoud.webp"
+    },
+    {
+      "id": "sauvage",
+      "model": "Sauvage",
+      "brand": "Dior",
+      "brandKnown": true,
+      "notes": [
+        "Свежий",
+        "древесный профиль"
+      ],
+      "notesText": "Свежий; древесный профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwgGC4MoyNS/",
+      "verification": "",
+      "photo": "assets/img/bottles/sauvage.webp"
+    },
+    {
+      "id": "vetiver-d-hiver",
+      "model": "Vetiver d'Hiver",
+      "brand": "Armani Privé",
+      "brandKnown": true,
+      "notes": [
+        "Цитрусовый",
+        "ветивер"
+      ],
+      "notesText": "Цитрусовый; ветивер",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Cwe5Qj9IgrS/",
+      "verification": "",
+      "photo": "assets/img/bottles/vetiver-d-hiver.webp"
+    },
+    {
+      "id": "silver-mountain-water",
+      "model": "Silver Mountain Water",
+      "brand": "Creed",
+      "brandKnown": true,
+      "notes": [
+        "Свежий",
+        "фужерный"
+      ],
+      "notesText": "Свежий; фужерный",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwbRYAhoBto/",
+      "verification": "",
+      "photo": "assets/img/bottles/silver-mountain-water.webp"
+    },
+    {
+      "id": "escentric-01",
+      "model": "Escentric 01",
+      "brand": "Escentric Molecules",
+      "brandKnown": true,
+      "notes": [
+        "Молекулярный",
+        "древесный"
+      ],
+      "notesText": "Молекулярный; древесный",
+      "volumes": [
+        "200 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwbOWS4IZpw/",
+      "verification": "",
+      "photo": "assets/img/bottles/escentric-01.webp"
+    },
+    {
+      "id": "escentric-02",
+      "model": "Escentric 02",
+      "brand": "Escentric Molecules",
+      "brandKnown": true,
+      "notes": [
+        "Молекулярный",
+        "свежий"
+      ],
+      "notesText": "Молекулярный; свежий",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwbKkdtI86e/",
+      "verification": "",
+      "photo": "assets/img/bottles/escentric-02.webp"
+    },
+    {
+      "id": "wild-pears",
+      "model": "Wild Pears",
+      "brand": "Montale",
+      "brandKnown": true,
+      "notes": [
+        "Фруктовый",
+        "фужерный"
+      ],
+      "notesText": "Фруктовый; фужерный",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwbGH22o1Ce/",
+      "verification": "",
+      "photo": "assets/img/bottles/wild-pears.webp"
+    },
+    {
+      "id": "english-pear-freesia",
+      "model": "English Pear & Freesia",
+      "brand": "Jo Malone London",
+      "brandKnown": true,
+      "notes": [
+        "Груша",
+        "фрезия"
+      ],
+      "notesText": "Груша; фрезия",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwaoR8vImz-/",
+      "verification": "",
+      "photo": "assets/img/bottles/english-pear-freesia.webp"
+    },
+    {
+      "id": "aventus",
+      "model": "Aventus",
+      "brand": "Creed",
+      "brandKnown": true,
+      "notes": [
+        "Фруктовый",
+        "древесный"
+      ],
+      "notesText": "Фруктовый; древесный",
+      "volumes": [
+        "30 мл",
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwaOJjuo1Jj/",
+      "verification": "",
+      "photo": "assets/img/bottles/aventus.webp"
+    },
+    {
+      "id": "kinski",
+      "model": "Kinski",
+      "brand": "Kinski",
+      "brandKnown": true,
+      "notes": [],
+      "notesText": "",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwaDNdpogMZ/",
+      "verification": "",
+      "photo": "assets/img/bottles/kinski.webp"
+    },
+    {
+      "id": "more-than-words",
+      "model": "More Than Words",
+      "brand": "Xerjoff",
+      "brandKnown": true,
+      "notes": [
+        "Древесный",
+        "цветочный",
+        "фруктовый",
+        "ладан"
+      ],
+      "notesText": "Древесный; цветочный; фруктовый; ладан",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwZ_qobokIe/",
+      "verification": "",
+      "photo": "assets/img/bottles/more-than-words.webp"
+    },
+    {
+      "id": "chocolate-greedy",
+      "model": "Chocolate Greedy",
+      "brand": "Montale",
+      "brandKnown": true,
+      "notes": [
+        "Шоколадный",
+        "восточно-гурманский"
+      ],
+      "notesText": "Шоколадный; восточно-гурманский",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwZ8auCo9QE/",
+      "verification": "",
+      "photo": "assets/img/bottles/chocolate-greedy.webp"
+    },
+    {
+      "id": "in-the-city-of-sin",
+      "model": "In the City of Sin",
+      "brand": "Kilian",
+      "brandKnown": true,
+      "notes": [
+        "Фруктовый",
+        "цветочный профиль"
+      ],
+      "notesText": "Фруктовый; цветочный профиль",
+      "volumes": [
+        "50 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwYdenEIHOE/",
+      "verification": "",
+      "photo": "assets/img/bottles/in-the-city-of-sin.webp"
+    },
+    {
+      "id": "bal-d-afrique",
+      "model": "Bal d'Afrique",
+      "brand": "Byredo",
+      "brandKnown": true,
+      "notes": [
+        "Африканская тема",
+        "цветочный профиль"
+      ],
+      "notesText": "Африканская тема; цветочный профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwXIF9QIDBG/",
+      "verification": "",
+      "photo": "assets/img/bottles/bal-d-afrique.webp"
+    },
+    {
+      "id": "kirke",
+      "model": "Kirke",
+      "brand": "Tiziana Terenzi",
+      "brandKnown": true,
+      "notes": [
+        "Фруктово-шипровый профиль"
+      ],
+      "notesText": "Фруктово-шипровый профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwWGyoao9zU/",
+      "verification": "",
+      "photo": "assets/img/bottles/kirke.webp"
+    },
+    {
+      "id": "mandarino-di-amalfi",
+      "model": "Mandarino di Amalfi",
+      "brand": "Tom Ford",
+      "brandKnown": true,
+      "notes": [
+        "Цитрус",
+        "мускус",
+        "травяные ноты"
+      ],
+      "notesText": "Цитрус; мускус; травяные ноты",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwVVK2Kox4E/",
+      "verification": "",
+      "photo": "assets/img/bottles/mandarino-di-amalfi.webp"
+    },
+    {
+      "id": "cocaine",
+      "model": "Cocaine",
+      "brand": "Franck Boclet",
+      "brandKnown": true,
+      "notes": [
+        "Тубероза",
+        "белые цветы"
+      ],
+      "notesText": "Тубероза; белые цветы",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwUpFG5IJi8/",
+      "verification": "",
+      "photo": "assets/img/bottles/cocaine.webp"
+    },
+    {
+      "id": "andromeda",
+      "model": "Andromeda",
+      "brand": "Tiziana Terenzi",
+      "brandKnown": true,
+      "notes": [
+        "Цветочный",
+        "фруктовый",
+        "мускус"
+      ],
+      "notesText": "Цветочный; фруктовый; мускус",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwUmnDIo3Jg/",
+      "verification": "",
+      "photo": "assets/img/bottles/andromeda.webp"
+    },
+    {
+      "id": "kissing",
+      "model": "Kissing",
+      "brand": "Kilian",
+      "brandKnown": true,
+      "notes": [
+        "Цветочный",
+        "ландыш",
+        "древесные ноты"
+      ],
+      "notesText": "Цветочный; ландыш; древесные ноты",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwTp8n-oNRB/",
+      "verification": "",
+      "photo": "assets/img/bottles/kissing.webp"
+    },
+    {
+      "id": "pink-molecule",
+      "model": "Pink Molecule",
+      "brand": "Zarkoperfume",
+      "brandKnown": true,
+      "notes": [
+        "Женственный",
+        "цветочный"
+      ],
+      "notesText": "Женственный; цветочный",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwTjIkvou_h/",
+      "verification": "",
+      "photo": "assets/img/bottles/pink-molecule.webp"
+    },
+    {
+      "id": "love-tuberose",
+      "model": "Love Tuberose",
+      "brand": "Amouage",
+      "brandKnown": true,
+      "notes": [
+        "Сладкий",
+        "белоцветочный"
+      ],
+      "notesText": "Сладкий; белоцветочный",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwTgSaIIzH_/",
+      "verification": "",
+      "photo": "assets/img/bottles/love-tuberose.webp"
+    },
+    {
+      "id": "erba-pura",
+      "model": "Erba Pura",
+      "brand": "Xerjoff",
+      "brandKnown": true,
+      "notes": [
+        "Фруктовый",
+        "концентрированный"
+      ],
+      "notesText": "Фруктовый; концентрированный",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwTe1kAoSbv/",
+      "verification": "",
+      "photo": "assets/img/bottles/erba-pura.webp"
+    },
+    {
+      "id": "black-phantom",
+      "model": "Black Phantom",
+      "brand": "Kilian",
+      "brandKnown": true,
+      "notes": [
+        "Кофе",
+        "ром",
+        "сладкая древесина"
+      ],
+      "notesText": "Кофе; ром; сладкая древесина",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwTb3vRI-xD/",
+      "verification": "",
+      "photo": "assets/img/bottles/black-phantom.webp"
+    },
+    {
+      "id": "fetish-pour-homme",
+      "model": "Fetish Pour Homme",
+      "brand": "Roja Parfums",
+      "brandKnown": true,
+      "notes": [
+        "Шипровый",
+        "пряный"
+      ],
+      "notesText": "Шипровый; пряный",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwQhw-woqCI/",
+      "verification": "",
+      "photo": "assets/img/bottles/fetish-pour-homme.webp"
+    },
+    {
+      "id": "1872-vetiver",
+      "model": "1872 Vetiver",
+      "brand": "Clive Christian",
+      "brandKnown": true,
+      "notes": [
+        "Шипровый",
+        "ветивер"
+      ],
+      "notesText": "Шипровый; ветивер",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwQfzp0oTTI/",
+      "verification": "",
+      "photo": "assets/img/bottles/1872-vetiver.webp"
+    },
+    {
+      "id": "no-5-floral-amber-sensual-musk",
+      "model": "No. 5 Floral Amber Sensual Musk",
+      "brand": "Rosendo Mateu",
+      "brandKnown": true,
+      "notes": [
+        "Цветочный",
+        "амбровый",
+        "мускус"
+      ],
+      "notesText": "Цветочный; амбровый; мускус",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwPU-Ibo1UW/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "nolita",
+      "model": "Nolita",
+      "brand": "Bond No. 9",
+      "brandKnown": true,
+      "notes": [
+        "Цветочный",
+        "фруктовый профиль"
+      ],
+      "notesText": "Цветочный; фруктовый профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwQi3jmIzlP/",
+      "verification": "",
+      "photo": "assets/img/bottles/nolita.webp"
+    },
+    {
+      "id": "black-saffron",
+      "model": "Black Saffron",
+      "brand": "Byredo",
+      "brandKnown": true,
+      "notes": [
+        "Шафран",
+        "можжевельник",
+        "грейпфрут",
+        "кожа"
+      ],
+      "notesText": "Шафран; можжевельник; грейпфрут; кожа",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwX4IRgodJD/",
+      "verification": "",
+      "photo": "assets/img/bottles/black-saffron.webp"
+    },
+    {
+      "id": "vodka-on-the-rocks",
+      "model": "Vodka on the Rocks",
+      "brand": "Kilian",
+      "brandKnown": true,
+      "notes": [
+        "Водка",
+        "ландыш",
+        "роза",
+        "ревень",
+        "кедр",
+        "дубовый мох"
+      ],
+      "notesText": "Водка; ландыш; роза; ревень; кедр; дубовый мох",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwV_tdSoAZ9/",
+      "verification": "",
+      "photo": "assets/img/bottles/vodka-on-the-rocks.webp"
+    },
+    {
+      "id": "private-blend-amber-absolute",
+      "model": "Private Blend Amber Absolute",
+      "brand": "Tom Ford",
+      "brandKnown": true,
+      "notes": [
+        "Восточный",
+        "амбровый"
+      ],
+      "notesText": "Восточный; амбровый",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzaNxM8IAhw/",
+      "verification": "",
+      "photo": "assets/img/bottles/private-blend-amber-absolute.webp"
+    },
+    {
+      "id": "megamare",
+      "model": "Megamare",
+      "brand": "Orto Parisi",
+      "brandKnown": true,
+      "notes": [
+        "Морская соль",
+        "морской профиль"
+      ],
+      "notesText": "Морская соль; морской профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzYU_EZrfcA/",
+      "verification": "",
+      "photo": "assets/img/bottles/megamare.webp"
+    },
+    {
+      "id": "fleur-de-portofino",
+      "model": "Fleur de Portofino",
+      "brand": "Tom Ford",
+      "brandKnown": true,
+      "notes": [
+        "Цветочный",
+        "цитрусовый"
+      ],
+      "notesText": "Цветочный; цитрусовый",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzksIZLorqF/",
+      "verification": "",
+      "photo": "assets/img/bottles/fleur-de-portofino.webp"
+    },
+    {
+      "id": "soleil-blanc",
+      "model": "Soleil Blanc",
+      "brand": "Tom Ford",
+      "brandKnown": true,
+      "notes": [],
+      "notesText": "",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DLt0AxeTofW/",
+      "verification": "Название видно в хэштеге",
+      "photo": "assets/img/bottles/soleil-blanc.webp"
+    },
+    {
+      "id": "good-girl-gone-bad",
+      "model": "Good Girl Gone Bad",
+      "brand": "Kilian",
+      "brandKnown": true,
+      "notes": [
+        "Жасмин",
+        "османтус",
+        "майская роза",
+        "цветочно-фруктовый профиль"
+      ],
+      "notesText": "Жасмин; османтус; майская роза; цветочно-фруктовый профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzaPJYIo_DF/",
+      "verification": "",
+      "photo": "assets/img/bottles/good-girl-gone-bad.webp"
+    },
+    {
+      "id": "pur-oud",
+      "model": "Pur Oud",
+      "brand": "",
+      "brandKnown": false,
+      "notes": [],
+      "notesText": "",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFrwU9wtp9_/",
+      "verification": "Название указано в хэштеге; бренд не подтверждён",
+      "photo": ""
+    },
+    {
+      "id": "accento",
+      "model": "Accento",
+      "brand": "Sospiro",
+      "brandKnown": true,
+      "notes": [
+        "Фруктово-цветочный профиль"
+      ],
+      "notesText": "Фруктово-цветочный профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwXcF7DIlg2/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "ganymede",
+      "model": "Ganymede",
+      "brand": "Marc-Antoine Barrois",
+      "brandKnown": true,
+      "notes": [
+        "Минеральный",
+        "кожаный профиль"
+      ],
+      "notesText": "Минеральный; кожаный профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0o-TTjLX8f/",
+      "verification": "",
+      "photo": "assets/img/bottles/ganymede.webp"
+    },
+    {
+      "id": "arabesque",
+      "model": "Arabesque",
+      "brand": "",
+      "brandKnown": false,
+      "notes": [],
+      "notesText": "",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzAwC82oxCF/",
+      "verification": "Модель названа; бренд не указан",
+      "photo": ""
+    },
+    {
+      "id": "bitter-peach",
+      "model": "Bitter Peach",
+      "brand": "Tom Ford",
+      "brandKnown": true,
+      "notes": [
+        "Персиковый",
+        "фруктовый профиль"
+      ],
+      "notesText": "Персиковый; фруктовый профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/Cy__UP8Ixy9/",
+      "verification": "",
+      "photo": "assets/img/bottles/bitter-peach.webp"
+    },
+    {
+      "id": "moroccan-leather",
+      "model": "Moroccan Leather",
+      "brand": "Memo Paris",
+      "brandKnown": true,
+      "notes": [
+        "Ирис",
+        "мандарин",
+        "имбирь",
+        "кожаный профиль"
+      ],
+      "notesText": "Ирис; мандарин; имбирь; кожаный профиль",
+      "volumes": [],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwUd27OIf5y/",
+      "verification": "",
+      "photo": ""
+    },
+    {
+      "id": "viking",
+      "model": "Viking",
+      "brand": "Creed",
+      "brandKnown": true,
+      "notes": [
+        "Свежий",
+        "горький цитрусовый",
+        "мятный профиль"
+      ],
+      "notesText": "Свежий; горький цитрусовый; мятный профиль",
+      "volumes": [
+        "100 мл"
+      ],
+      "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwV030xIEPt/",
+      "verification": "",
+      "photo": "assets/img/bottles/viking.webp"
+    }
+  ]
+}
