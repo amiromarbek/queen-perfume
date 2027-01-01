@@ -22,6 +22,8 @@ const state = {
   quality: "",
 };
 
+let pushedProduct = false;
+
 function escapeHtml(value) {
   return String(value)
     .replaceAll("&", "&amp;")
@@ -175,6 +177,7 @@ function renderGrid() {
       const notes = item.notes.slice(0, 3).join(" · ") || "Описание не указано";
       return `
         <article class="card" data-id="${escapeHtml(item.id)}">
+          <a class="card-back" href="#catalog">← Назад</a>
           <button class="card-visual" type="button" data-open="${escapeHtml(item.id)}" aria-label="Открыть ${escapeHtml(item.model)}">
             ${bottleVisual(item)}
           </button>
@@ -238,16 +241,39 @@ function openModal(id) {
   document.getElementById("modal-reel").href = item.reel;
   modal.hidden = false;
   document.body.style.overflow = "hidden";
-  history.replaceState(null, "", `#${item.id}`);
+  modal.querySelector(".modal-back")?.focus();
+  if (location.hash !== `#${item.id}`) {
+    history.pushState({ queenProduct: item.id }, "", `#${item.id}`);
+    pushedProduct = true;
+  } else if (!history.state || history.state.queenProduct !== item.id) {
+    history.replaceState({ queenProduct: item.id }, "", `#${item.id}`);
+  }
+}
+
+function hideModal() {
+  const modal = document.getElementById("product-modal");
+  modal.hidden = true;
+  document.body.style.overflow = "";
+}
+
+function returnToCatalog(productId) {
+  history.replaceState(null, "", "#catalog");
+  const card = productId ? document.querySelector(`[data-id="${CSS.escape(productId)}"]`) : null;
+  if (card) card.scrollIntoView({ block: "center" });
+  else document.getElementById("catalog")?.scrollIntoView({ block: "start" });
 }
 
 function closeModal() {
   const modal = document.getElementById("product-modal");
-  modal.hidden = true;
-  document.body.style.overflow = "";
-  if (location.hash && location.hash !== "#catalog" && location.hash !== "#about" && location.hash !== "#contacts" && location.hash !== "#reviews" && location.hash !== "#top") {
-    history.replaceState(null, "", "#catalog");
+  if (modal.hidden) return;
+  const productId = history.state && history.state.queenProduct;
+  hideModal();
+  if (pushedProduct) {
+    pushedProduct = false;
+    history.back();
+    return;
   }
+  returnToCatalog(productId);
 }
 
 function bindUi() {
@@ -290,6 +316,13 @@ function bindUi() {
     renderGrid();
   });
   document.getElementById("product-grid").addEventListener("click", (event) => {
+    const back = event.target.closest(".card-back");
+    if (back) {
+      event.preventDefault();
+      document.getElementById("catalog")?.scrollIntoView({ block: "start" });
+      history.replaceState(null, "", "#catalog");
+      return;
+    }
     const opener = event.target.closest("[data-open]");
     if (opener) openModal(opener.dataset.open);
   });
@@ -298,6 +331,15 @@ function bindUi() {
   });
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") closeModal();
+  });
+  window.addEventListener("popstate", () => {
+    pushedProduct = false;
+    const hash = decodeURIComponent(location.hash.replace("#", ""));
+    if (hash && state.items.some((item) => item.id === hash)) {
+      openModal(hash);
+      return;
+    }
+    hideModal();
   });
 
   const toggle = document.querySelector(".menu-toggle");
