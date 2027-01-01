@@ -537,10 +537,17 @@ h2 { font-size: clamp(36px, 5vw, 58px); }
   min-height: 360px;
   display: grid;
   place-items: center;
+  overflow: hidden;
   background: radial-gradient(circle at 50% 70%, rgba(212,175,90,0.18), transparent 46%), #0c0b09;
 }
 .modal-visual .bottle { width: 120px; height: 230px; }
-.modal-visual .bottle-photo { padding: 24px; }
+.modal-visual .bottle-photo {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  padding: 24px;
+}
 .modal-visual { position: relative; }
 .modal-body { padding: 36px 32px; }
 .modal-body h2 { font-size: 48px; margin-bottom: 12px; }
@@ -574,11 +581,26 @@ h2 { font-size: clamp(36px, 5vw, 58px); }
   .hero-grid, .about-grid, .contacts-card, .reviews-card, .footer-grid, .modal-panel, .grid, .select-row {
     grid-template-columns: 1fr;
   }
+  .modal-panel { grid-template-rows: auto auto auto; }
+  .modal-visual {
+    min-height: min(42vh, 320px);
+    height: auto;
+    max-height: none;
+    align-content: center;
+  }
+  .modal-visual .bottle-photo {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: min(42vh, 320px);
+    padding: 16px;
+    object-fit: contain;
+  }
+  .modal-visual .bottle { width: 96px; height: 180px; }
   .hero { padding-top: 28px; }
   .hero-visual { min-height: 280px; }
   .hero-card { justify-self: start; }
   .grid { grid-template-columns: repeat(2, 1fr); }
-  .modal-visual { min-height: 220px; }
   .phone { font-size: 34px; }
 }
 
