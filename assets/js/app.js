@@ -123,7 +123,7 @@ function renderGrid() {
   grid.innerHTML = visible
     .map((item) => {
       const brand = displayBrand(item);
-      const notes = item.notes.slice(0, 3).join(" · ") || "Описание в подписи не указано";
+      const notes = item.notes.slice(0, 3).join(" · ") || "Описание не указано";
       return `
         <article class="card" data-id="${escapeHtml(item.id)}">
           <button class="card-visual" type="button" data-open="${escapeHtml(item.id)}" aria-label="Открыть ${escapeHtml(item.model)}">
@@ -155,7 +155,7 @@ function openModal(id) {
   document.getElementById("modal-title").textContent = item.model;
   document.getElementById("modal-notes").innerHTML = item.notes.length
     ? item.notes.map((note) => `<span class="chip">${escapeHtml(note)}</span>`).join("")
-    : `<span class="chip">Заметки в подписи не указаны</span>`;
+    : `<span class="chip">Заметки не указаны</span>`;
   const volume = document.getElementById("modal-volume");
   if (item.volumes.length) {
     volume.hidden = false;

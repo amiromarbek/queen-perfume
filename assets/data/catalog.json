@@ -7,7 +7,6 @@
   "whatsappUrl": "https://wa.me/77074200563",
   "bio": "Персональный куратор и консультант по парфюмерии",
   "priceLine": "Уточнить у консультанта",
-  "trialNote": "Пробный каталог: названия собраны по подписям к публикациям Instagram. Список может быть неполным.",
   "items": [
     {
       "id": "this-is-not-testosterone",
@@ -41,7 +40,7 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Dc3msF6N5Fd/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/gaba.webp"
     },
     {
       "id": "this-is-not-caffeine",
@@ -165,7 +164,7 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcluNBjtigh/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/aurica.webp"
     },
     {
       "id": "valaya",
@@ -371,8 +370,8 @@
       "notesText": "Мягкий; чистый; мускусный профиль",
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DXT8BeJjXKz/",
-      "verification": "Бренд в подписи не подтверждён",
-      "photo": ""
+      "verification": "Бренд не подтверждён",
+      "photo": "assets/img/bottles/musk-kashmir.webp"
     },
     {
       "id": "oud-voyager",
@@ -439,7 +438,7 @@
         "100 мл"
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DWB275XjDds/",
-      "verification": "Точное название варианта в подписи не указано",
+      "verification": "Точное название варианта не указано",
       "photo": "assets/img/bottles/grapefruit.webp"
     },
     {
@@ -478,7 +477,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV-PeTAjEhI/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/epic.webp"
     },
     {
       "id": "oud-zarian",
@@ -850,7 +849,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOOGGN8jFrd/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/tabac-28-miami.webp"
     },
     {
       "id": "no-10-desir-du-coeur",
@@ -922,7 +921,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFw1Xpvt2b8/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/chic-shaik-no-70.webp"
     },
     {
       "id": "cosmic-cloud",
@@ -1022,7 +1021,7 @@
       "notesText": "Маракуйя; уд; восточный профиль",
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFeYUy5Id0x/",
-      "verification": "Бренд указан так в подписи",
+      "verification": "Бренд указан как Orientica",
       "photo": ""
     },
     {
@@ -1141,7 +1140,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DCD1DOHIwYQ/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/italian-leather.webp"
     },
     {
       "id": "ombre-leather",
@@ -1208,7 +1207,7 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C9oAV9di8cM/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/the-tragedy-of-lord-george.webp"
     },
     {
       "id": "straight-to-heaven",
@@ -1225,7 +1224,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C9iMTguOpRf/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/straight-to-heaven.webp"
     },
     {
       "id": "falcon-leather",
@@ -1241,7 +1240,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C9Ec23GCQOq/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/falcon-leather.webp"
     },
     {
       "id": "matcha-meditation",
@@ -1343,7 +1342,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8y9WKbMly4/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/the-blazing-mr-sam.webp"
     },
     {
       "id": "saks-new-york-oud",
@@ -1375,7 +1374,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8m_yCyslP_/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/dancing-queen.webp"
     },
     {
       "id": "l-homme-a-la-rose",
@@ -1456,7 +1455,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8SRWveMoat/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/gumin.webp"
     },
     {
       "id": "california-dream",
@@ -1488,7 +1487,7 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8PKeSlihU6/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/montabaco.webp"
     },
     {
       "id": "devil-s-intrigue",
@@ -1505,7 +1504,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8MonhDiAKS/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/devil-s-intrigue.webp"
     },
     {
       "id": "grand-soir",
@@ -1761,7 +1760,7 @@
         "50 мл"
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C2fqv4bLesU/",
-      "verification": "Название в подписи передано русским переводом",
+      "verification": "Название передано русским переводом",
       "photo": "assets/img/bottles/love-don-t-be-shy.webp"
     },
     {
@@ -1828,7 +1827,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C14ZrAmMpAC/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/iberian-leather.webp"
     },
     {
       "id": "oligarch",
@@ -1875,7 +1874,7 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C00jE84Ium9/",
       "verification": "В других публикациях назван Opulent Shaik Classic No. 77",
-      "photo": ""
+      "photo": "assets/img/bottles/opulent-blue-classic-no-77.webp"
     },
     {
       "id": "delina-exclusif",
@@ -1902,7 +1901,7 @@
       "notesText": "",
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0qs3RYryBw/",
-      "verification": "Бренд не подтверждён в подписи",
+      "verification": "Бренд не подтверждён",
       "photo": ""
     },
     {
@@ -1937,8 +1936,8 @@
         "100 мл"
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0iDSEao4Zs/",
-      "verification": "Подпись ставит под вопрос Zara; бренд не подтверждён ею",
-      "photo": ""
+      "verification": "Бренд не подтверждён",
+      "photo": "assets/img/bottles/bois-imperial.webp"
     },
     {
       "id": "baccarat-rouge-540",
@@ -2077,7 +2076,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CznPLrAI1kg/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/opus-vii.webp"
     },
     {
       "id": "irish-leather",
@@ -2094,7 +2093,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Czkuo8voMXW/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/irish-leather.webp"
     },
     {
       "id": "french-leather",
@@ -2111,7 +2110,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Czhtrx0IaTP/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/french-leather.webp"
     },
     {
       "id": "blue-sapphire",
@@ -2160,7 +2159,7 @@
         "250 мл"
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Czft95sIjVl/",
-      "verification": "В подписи явно указаны 30 мл; 125 мл; 250 мл",
+      "verification": "Указаны объёмы 30 мл, 125 мл и 250 мл",
       "photo": "assets/img/bottles/black-afgano.webp"
     },
     {
@@ -2173,7 +2172,7 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzdQorkLAUZ/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/black-pepper-amber-neroli.webp"
     },
     {
       "id": "cosmos-flower",
@@ -2190,7 +2189,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzYlbJMseDX/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/cosmos-flower.webp"
     },
     {
       "id": "pomegranate-noir",
@@ -2203,7 +2202,7 @@
         "100 мл"
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CznPrpBIenh/",
-      "verification": "Объём в подписи указан без единицы и не считается подтверждённым.",
+      "verification": "Объём указан без единицы и не считается подтверждённым.",
       "photo": "assets/img/bottles/pomegranate-noir.webp"
     },
     {
@@ -2239,7 +2238,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzUxvE6oGXo/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/rouge-malachite.webp"
     },
     {
       "id": "tobacco-vanille",
@@ -2322,7 +2321,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzJrG8ULnW8/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/dolce-amalfi.webp"
     },
     {
       "id": "fleur-narcotique",
@@ -2441,7 +2440,7 @@
         "100 мл"
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CxBPr3hI2eg/",
-      "verification": "Название передано так в подписи; точное официальное наименование не подтверждено",
+      "verification": "Точное официальное наименование не подтверждено",
       "photo": ""
     },
     {
@@ -2929,7 +2928,7 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwPU-Ibo1UW/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/no-5-floral-amber-sensual-musk.webp"
     },
     {
       "id": "nolita",
@@ -3048,7 +3047,7 @@
         "100 мл"
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DLt0AxeTofW/",
-      "verification": "Название видно в хэштеге",
+      "verification": "",
       "photo": "assets/img/bottles/soleil-blanc.webp"
     },
     {
@@ -3079,8 +3078,8 @@
       "notesText": "",
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFrwU9wtp9_/",
-      "verification": "Название указано в хэштеге; бренд не подтверждён",
-      "photo": ""
+      "verification": "Бренд не подтверждён",
+      "photo": "assets/img/bottles/pur-oud.webp"
     },
     {
       "id": "accento",
@@ -3155,7 +3154,7 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwUd27OIf5y/",
       "verification": "",
-      "photo": ""
+      "photo": "assets/img/bottles/moroccan-leather.webp"
     },
     {
       "id": "viking",
