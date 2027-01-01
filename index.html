@@ -67,7 +67,7 @@
         <div class="section-head">
           <p class="eyebrow">Витрина</p>
           <h2>Каталог ароматов</h2>
-          <p class="section-lead">Поиск по названию, бренду и заметкам. На каждой карточке: <strong>Уточнить у консультанта</strong></p>
+          <p class="section-lead">Поиск по названию, бренду и заметкам. Можно отфильтровать по уровню качества. На каждой карточке: <strong>Уточнить у консультанта</strong></p>
         </div>
 
         <div class="filters" id="filters">
@@ -75,12 +75,31 @@
             <span class="sr-only">Поиск</span>
             <input id="search" type="search" placeholder="Найти аромат, бренд или ноту" autocomplete="off" />
           </label>
-          <label class="select-wrap">
-            <span>Бренд</span>
-            <select id="brand-filter">
-              <option value="">Все бренды</option>
-            </select>
-          </label>
+          <div class="select-row">
+            <label class="select-wrap">
+              <span>Бренд</span>
+              <select id="brand-filter">
+                <option value="">Все бренды</option>
+              </select>
+            </label>
+            <label class="select-wrap">
+              <span>Качество</span>
+              <select id="quality-filter">
+                <option value="">все</option>
+                <option value="бюджет">бюджет</option>
+                <option value="среднее качество">среднее</option>
+                <option value="хорошее качество">хорошее</option>
+                <option value="не определено">не определено</option>
+              </select>
+            </label>
+          </div>
+          <div class="moods" id="quality-filters" role="group" aria-label="Уровень качества">
+            <button type="button" class="mood is-on" data-quality="">все</button>
+            <button type="button" class="mood" data-quality="бюджет">бюджет</button>
+            <button type="button" class="mood" data-quality="среднее качество">среднее</button>
+            <button type="button" class="mood" data-quality="хорошее качество">хорошее</button>
+            <button type="button" class="mood" data-quality="не определено">не определено</button>
+          </div>
           <div class="moods" id="mood-filters" role="group" aria-label="Характер аромата"></div>
           <div class="filter-meta">
             <p id="result-count"></p>
@@ -149,6 +168,7 @@
         <p class="eyebrow" id="modal-brand"></p>
         <h2 id="modal-title"></h2>
         <p class="price-line">Уточнить у консультанта</p>
+        <p class="quality-line" id="modal-quality"></p>
         <div id="modal-notes" class="chip-row"></div>
         <p class="volume" id="modal-volume" hidden></p>
         <p class="verify" id="modal-verify" hidden></p>

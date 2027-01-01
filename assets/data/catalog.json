@@ -24,7 +24,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Dc6GnKbNvxJ/",
       "verification": "",
-      "photo": "assets/img/bottles/this-is-not-testosterone.webp"
+      "photo": "assets/img/bottles/this-is-not-testosterone.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "This Is Not Testosterone: Молодой французский нишевый дом среднего ценового сегмента, не люкс уровня Creed/Amouage."
     },
     {
       "id": "gaba",
@@ -40,7 +42,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Dc3msF6N5Fd/",
       "verification": "",
-      "photo": "assets/img/bottles/gaba.webp"
+      "photo": "assets/img/bottles/gaba.webp",
+      "qualityTier": "не определено",
+      "qualityReason": "GABA: Бренд не указан или не подтверждён, уровень не назначался."
     },
     {
       "id": "this-is-not-caffeine",
@@ -58,7 +62,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Dc0_8LZNjUI/",
       "verification": "",
-      "photo": "assets/img/bottles/this-is-not-caffeine.webp"
+      "photo": "assets/img/bottles/this-is-not-caffeine.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "This Is Not Caffeine: Молодой французский нишевый дом среднего ценового сегмента, не люкс уровня Creed/Amouage."
     },
     {
       "id": "this-is-not-dopamine",
@@ -76,7 +82,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcycGdwtXRB/",
       "verification": "",
-      "photo": "assets/img/bottles/this-is-not-dopamine.webp"
+      "photo": "assets/img/bottles/this-is-not-dopamine.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "This Is Not Dopamine: Молодой французский нишевый дом среднего ценового сегмента, не люкс уровня Creed/Amouage."
     },
     {
       "id": "can-t-get-enough",
@@ -91,7 +99,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcvxelJNcS4/",
       "verification": "",
-      "photo": "assets/img/bottles/can-t-get-enough.webp"
+      "photo": "assets/img/bottles/can-t-get-enough.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Can't Get Enough: Нишевый дом Initio Parfums Privés, люксовый сегмент селективной парфюмерии."
     },
     {
       "id": "mojave-ghost",
@@ -111,7 +121,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DctSqquNdDy/",
       "verification": "",
-      "photo": "assets/img/bottles/mojave-ghost.webp"
+      "photo": "assets/img/bottles/mojave-ghost.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Mojave Ghost: Устоявшийся современный нишевый дом люксового сегмента."
     },
     {
       "id": "amber-wood",
@@ -130,7 +142,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcqxgrMN5RG/",
       "verification": "",
-      "photo": "assets/img/bottles/amber-wood.webp"
+      "photo": "assets/img/bottles/amber-wood.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Amber Wood: Крупный ближневосточный дом с собственными композициями; доступнее европейской люкс-ниши."
     },
     {
       "id": "arabians-tonka",
@@ -149,7 +163,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcoJ98OtB2q/",
       "verification": "",
-      "photo": "assets/img/bottles/arabians-tonka.webp"
+      "photo": "assets/img/bottles/arabians-tonka.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Arabians Tonka: Доступная ниша: собственные композиции, рыночная позиция ниже люксовых домов."
     },
     {
       "id": "aurica",
@@ -164,7 +180,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcluNBjtigh/",
       "verification": "",
-      "photo": "assets/img/bottles/aurica.webp"
+      "photo": "assets/img/bottles/aurica.webp",
+      "qualityTier": "не определено",
+      "qualityReason": "Aurica: Бренд не указан или не подтверждён, уровень не назначался."
     },
     {
       "id": "valaya",
@@ -183,7 +201,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Dci4c5DN2NK/",
       "verification": "",
-      "photo": "assets/img/bottles/valaya.webp"
+      "photo": "assets/img/bottles/valaya.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Valaya: Французский нишевый дом люксового сегмента, устойчивая высокая рыночная позиция."
     },
     {
       "id": "britannia",
@@ -204,7 +224,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcgUmUdNPVz/",
       "verification": "",
-      "photo": "assets/img/bottles/britannia.webp"
+      "photo": "assets/img/bottles/britannia.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Britannia: Ультра-люксовый нишевый дом Roja Dove, одна из самых высоких позиций на рынке."
     },
     {
       "id": "hibiscus-mahajad",
@@ -225,7 +247,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Dcd0ydYN7tX/",
       "verification": "32% — концентрация, не объём",
-      "photo": "assets/img/bottles/hibiscus-mahajad.webp"
+      "photo": "assets/img/bottles/hibiscus-mahajad.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Hibiscus Mahajád: Парижский нишевый дом люксового сегмента."
     },
     {
       "id": "outlands",
@@ -242,7 +266,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcbT4OXN_9g/",
       "verification": "",
-      "photo": "assets/img/bottles/outlands.webp"
+      "photo": "assets/img/bottles/outlands.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Outlands: Оманский нишевый дом высокого класса: собственные композиции, люксовая рыночная позиция."
     },
     {
       "id": "torino25",
@@ -263,7 +289,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcYpZLuNsJc/",
       "verification": "",
-      "photo": "assets/img/bottles/torino25.webp"
+      "photo": "assets/img/bottles/torino25.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Torino25: Итальянский люксовый нишевый дом, высокая рыночная позиция."
     },
     {
       "id": "ink-mark",
@@ -282,7 +310,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcV_9NBtEk1/",
       "verification": "",
-      "photo": "assets/img/bottles/ink-mark.webp"
+      "photo": "assets/img/bottles/ink-mark.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Ink Mark: Люксовая линия Louis Vuitton Parfums: закрытая высокая парфюмерия модного дома."
     },
     {
       "id": "moon-tale",
@@ -297,7 +327,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcTd3HTtpPt/",
       "verification": "",
-      "photo": "assets/img/bottles/moon-tale.webp"
+      "photo": "assets/img/bottles/moon-tale.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Moon Tale: Люксовая линия Louis Vuitton Parfums: закрытая высокая парфюмерия модного дома."
     },
     {
       "id": "rain-tea",
@@ -316,7 +348,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcQ7JyqNL50/",
       "verification": "",
-      "photo": "assets/img/bottles/rain-tea.webp"
+      "photo": "assets/img/bottles/rain-tea.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Rain Tea: Люксовая линия Louis Vuitton Parfums: закрытая высокая парфюмерия модного дома."
     },
     {
       "id": "blue-talisman-extrait",
@@ -335,7 +369,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DcOXKgfNTZQ/",
       "verification": "",
-      "photo": "assets/img/bottles/blue-talisman-extrait.webp"
+      "photo": "assets/img/bottles/blue-talisman-extrait.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Blue Talisman Extrait: Парижский нишевый дом люксового сегмента."
     },
     {
       "id": "smoking-hot",
@@ -355,7 +391,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DXW9hjYjMuU/",
       "verification": "",
-      "photo": "assets/img/bottles/smoking-hot.webp"
+      "photo": "assets/img/bottles/smoking-hot.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Smoking Hot: Нишевый люксовый дом Kilian Paris (Estée Lauder), высокая рыночная позиция."
     },
     {
       "id": "musk-kashmir",
@@ -371,7 +409,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DXT8BeJjXKz/",
       "verification": "Бренд не подтверждён",
-      "photo": "assets/img/bottles/musk-kashmir.webp"
+      "photo": "assets/img/bottles/musk-kashmir.webp",
+      "qualityTier": "не определено",
+      "qualityReason": "Musk Kashmir: Бренд не указан или не подтверждён, уровень не назначался."
     },
     {
       "id": "oud-voyager",
@@ -390,7 +430,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DXJkrm9jfEY/",
       "verification": "",
-      "photo": "assets/img/bottles/oud-voyager.webp"
+      "photo": "assets/img/bottles/oud-voyager.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Oud Voyager: Люксовый дизайнерский дом; Private Blend и ключевые релизы стоят выше масс-маркета."
     },
     {
       "id": "neorio",
@@ -407,7 +449,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DXD8ljvDaGG/",
       "verification": "",
-      "photo": "assets/img/bottles/neorio.webp"
+      "photo": "assets/img/bottles/neorio.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "NeoRio: Коллаборация люксового нишевого дома Xerjoff, высокая рыночная позиция."
     },
     {
       "id": "opus-v",
@@ -423,7 +467,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DWyjPhXDYKi/",
       "verification": "",
-      "photo": "assets/img/bottles/opus-v.webp"
+      "photo": "assets/img/bottles/opus-v.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Opus V: Оманский нишевый дом высокого класса: собственные композиции, люксовая рыночная позиция."
     },
     {
       "id": "grapefruit",
@@ -439,7 +485,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DWB275XjDds/",
       "verification": "Точное название варианта не указано",
-      "photo": "assets/img/bottles/grapefruit.webp"
+      "photo": "assets/img/bottles/grapefruit.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Grapefruit: Престижный, но доступный дизайнерский бренд; не ультра-люкс и не масс-маркет."
     },
     {
       "id": "royal-oud",
@@ -456,7 +504,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV_L400jNHe/",
       "verification": "",
-      "photo": "assets/img/bottles/royal-oud.webp"
+      "photo": "assets/img/bottles/royal-oud.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Royal Oud: Исторический люксовый дом; рыночная позиция выше дизайнерского масс-маркета."
     },
     {
       "id": "epic",
@@ -477,7 +527,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV-PeTAjEhI/",
       "verification": "",
-      "photo": "assets/img/bottles/epic.webp"
+      "photo": "assets/img/bottles/epic.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Epic: Оманский нишевый дом высокого класса: собственные композиции, люксовая рыночная позиция."
     },
     {
       "id": "oud-zarian",
@@ -498,7 +550,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV8pb9bjJN-/",
       "verification": "",
-      "photo": "assets/img/bottles/oud-zarian.webp"
+      "photo": "assets/img/bottles/oud-zarian.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Oud Zarian: Исторический люксовый дом; рыночная позиция выше дизайнерского масс-маркета."
     },
     {
       "id": "red-tobacco",
@@ -518,7 +572,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV72XRPDF07/",
       "verification": "",
-      "photo": "assets/img/bottles/red-tobacco.webp"
+      "photo": "assets/img/bottles/red-tobacco.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Red Tobacco: Доступная ниша, сестра Montale; качество выше клонов, позиция ниже люкса."
     },
     {
       "id": "althair",
@@ -533,7 +589,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV6Sdz-DEQM/",
       "verification": "",
-      "photo": "assets/img/bottles/althair.webp"
+      "photo": "assets/img/bottles/althair.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Althair: Французский нишевый дом люксового сегмента, устойчивая высокая рыночная позиция."
     },
     {
       "id": "musk-therapy",
@@ -547,7 +605,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV5LiTBDPdb/",
       "verification": "",
-      "photo": "assets/img/bottles/musk-therapy.webp"
+      "photo": "assets/img/bottles/musk-therapy.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Musk Therapy: Нишевый дом Initio Parfums Privés, люксовый сегмент селективной парфюмерии."
     },
     {
       "id": "blonde-amber",
@@ -564,7 +624,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV3kKsfDNg9/",
       "verification": "",
-      "photo": "assets/img/bottles/blonde-amber.webp"
+      "photo": "assets/img/bottles/blonde-amber.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Blonde Amber: Британский ультра-люксовый нишевый дом с высокой репутацией и ценовой полкой."
     },
     {
       "id": "guidance-46",
@@ -586,7 +648,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DV2fjR9jDn6/",
       "verification": "",
-      "photo": "assets/img/bottles/guidance-46.webp"
+      "photo": "assets/img/bottles/guidance-46.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Guidance 46: Оманский нишевый дом высокого класса: собственные композиции, люксовая рыночная позиция."
     },
     {
       "id": "kirke-overdose",
@@ -602,7 +666,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DVysmpxjfQt/",
       "verification": "",
-      "photo": "assets/img/bottles/kirke-overdose.webp"
+      "photo": "assets/img/bottles/kirke-overdose.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Kirke Overdose: Итальянский семейный нишевый дом люксового сегмента, экстракты высокой концентрации."
     },
     {
       "id": "sedley",
@@ -619,7 +685,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DU2WvTIDLaN/",
       "verification": "",
-      "photo": "assets/img/bottles/sedley.webp"
+      "photo": "assets/img/bottles/sedley.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Sedley: Французский нишевый дом люксового сегмента, устойчивая высокая рыночная позиция."
     },
     {
       "id": "guidance",
@@ -637,7 +705,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DUVDMcbDVCk/",
       "verification": "",
-      "photo": "assets/img/bottles/guidance.webp"
+      "photo": "assets/img/bottles/guidance.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Guidance: Оманский нишевый дом высокого класса: собственные композиции, люксовая рыночная позиция."
     },
     {
       "id": "symphony",
@@ -651,7 +721,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DUSYlXiDXv7/",
       "verification": "",
-      "photo": "assets/img/bottles/symphony.webp"
+      "photo": "assets/img/bottles/symphony.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Symphony: Люксовая линия Louis Vuitton Parfums: закрытая высокая парфюмерия модного дома."
     },
     {
       "id": "risvelium",
@@ -669,7 +741,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DUKq6sRjc7s/",
       "verification": "",
-      "photo": "assets/img/bottles/risvelium.webp"
+      "photo": "assets/img/bottles/risvelium.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Risvelium: Нишевая марка Alessandro Gualtieri, та же авторская люксовая ниша, что Nasomatto."
     },
     {
       "id": "virgin-island-water",
@@ -686,7 +760,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DR1O3UaDHGh/",
       "verification": "",
-      "photo": "assets/img/bottles/virgin-island-water.webp"
+      "photo": "assets/img/bottles/virgin-island-water.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Virgin Island Water: Исторический люксовый дом; рыночная позиция выше дизайнерского масс-маркета."
     },
     {
       "id": "terroni",
@@ -704,7 +780,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DRMTrhUDTKr/",
       "verification": "",
-      "photo": "assets/img/bottles/terroni.webp"
+      "photo": "assets/img/bottles/terroni.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Terroni: Нишевая марка Alessandro Gualtieri, та же авторская люксовая ниша, что Nasomatto."
     },
     {
       "id": "tilia",
@@ -722,7 +800,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOfcNm0jL98/",
       "verification": "",
-      "photo": "assets/img/bottles/tilia.webp"
+      "photo": "assets/img/bottles/tilia.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Tilia: Французский нишевый дом люксового сегмента."
     },
     {
       "id": "electric-cherry",
@@ -742,7 +822,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOdBPPCjfiv/",
       "verification": "",
-      "photo": "assets/img/bottles/electric-cherry.webp"
+      "photo": "assets/img/bottles/electric-cherry.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Electric Cherry: Люксовый дизайнерский дом; Private Blend и ключевые релизы стоят выше масс-маркета."
     },
     {
       "id": "matsukita",
@@ -760,7 +842,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOaFs4FiDUZ/",
       "verification": "",
-      "photo": "assets/img/bottles/matsukita.webp"
+      "photo": "assets/img/bottles/matsukita.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Matsukita: Британский ультра-люксовый нишевый дом с высокой репутацией и ценовой полкой."
     },
     {
       "id": "layton",
@@ -779,7 +863,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOXgr9uCDg2/",
       "verification": "",
-      "photo": "assets/img/bottles/layton.webp"
+      "photo": "assets/img/bottles/layton.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Layton: Французский нишевый дом люксового сегмента, устойчивая высокая рыночная позиция."
     },
     {
       "id": "moonlight-in-heaven",
@@ -796,7 +882,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOVTTwhjW4t/",
       "verification": "",
-      "photo": "assets/img/bottles/moonlight-in-heaven.webp"
+      "photo": "assets/img/bottles/moonlight-in-heaven.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Moonlight in Heaven: Нишевый люксовый дом Kilian Paris (Estée Lauder), высокая рыночная позиция."
     },
     {
       "id": "hanuman",
@@ -813,7 +901,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOSwnoADGE7/",
       "verification": "",
-      "photo": "assets/img/bottles/hanuman.webp"
+      "photo": "assets/img/bottles/hanuman.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Hanuman: Британский ультра-люксовый нишевый дом."
     },
     {
       "id": "meteore",
@@ -830,7 +920,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOP-jywDEY3/",
       "verification": "",
-      "photo": "assets/img/bottles/meteore.webp"
+      "photo": "assets/img/bottles/meteore.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Météore: Люксовая линия Louis Vuitton Parfums: закрытая высокая парфюмерия модного дома."
     },
     {
       "id": "tabac-28-miami",
@@ -849,7 +941,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DOOGGN8jFrd/",
       "verification": "",
-      "photo": "assets/img/bottles/tabac-28-miami.webp"
+      "photo": "assets/img/bottles/tabac-28-miami.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Tabac 28 Miami: Нишевый дом (Estée Lauder) с высокой репутацией и селективной дистрибуцией."
     },
     {
       "id": "no-10-desir-du-coeur",
@@ -865,7 +959,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DF4hOZttYD6/",
       "verification": "",
-      "photo": "assets/img/bottles/no-10-desir-du-coeur.webp"
+      "photo": "assets/img/bottles/no-10-desir-du-coeur.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "No. 10 Désir du Coeur: Нишевый люксовый дом, дистрибуция уровня Harrods / Saks."
     },
     {
       "id": "oud-minerale",
@@ -885,7 +981,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DF13NbTN3Y6/",
       "verification": "",
-      "photo": "assets/img/bottles/oud-minerale.webp"
+      "photo": "assets/img/bottles/oud-minerale.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Oud Minérale: Люксовый дизайнерский дом; Private Blend и ключевые релизы стоят выше масс-маркета."
     },
     {
       "id": "pegasus",
@@ -904,7 +1002,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFzVx_OtfWF/",
       "verification": "",
-      "photo": "assets/img/bottles/pegasus.webp"
+      "photo": "assets/img/bottles/pegasus.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Pegasus: Французский нишевый дом люксового сегмента, устойчивая высокая рыночная позиция."
     },
     {
       "id": "chic-shaik-no-70",
@@ -921,7 +1021,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFw1Xpvt2b8/",
       "verification": "",
-      "photo": "assets/img/bottles/chic-shaik-no-70.webp"
+      "photo": "assets/img/bottles/chic-shaik-no-70.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Chic Shaik No. 70: Оригинальный релиз Designer Shaik, не номерной клон; позиция ниже европейской люкс-ниши."
     },
     {
       "id": "cosmic-cloud",
@@ -940,7 +1042,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFuV3JNNRWh/",
       "verification": "",
-      "photo": "assets/img/bottles/cosmic-cloud.webp"
+      "photo": "assets/img/bottles/cosmic-cloud.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Cosmic Cloud: Люксовая линия Louis Vuitton Parfums: закрытая высокая парфюмерия модного дома."
     },
     {
       "id": "aqua-media-cologne-forte",
@@ -956,7 +1060,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFpEsa-tFIW/",
       "verification": "",
-      "photo": "assets/img/bottles/aqua-media-cologne-forte.webp"
+      "photo": "assets/img/bottles/aqua-media-cologne-forte.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Aqua Media Cologne Forte: Французский люксовый нишевый дом (в составе LVMH), высокая репутация."
     },
     {
       "id": "spell-on-you",
@@ -972,7 +1078,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFmhzKmNl-B/",
       "verification": "",
-      "photo": "assets/img/bottles/spell-on-you.webp"
+      "photo": "assets/img/bottles/spell-on-you.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Spell On You: Люксовая линия Louis Vuitton Parfums: закрытая высокая парфюмерия модного дома."
     },
     {
       "id": "dionisio",
@@ -989,7 +1097,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFj9ItSttFv/",
       "verification": "",
-      "photo": "assets/img/bottles/dionisio.webp"
+      "photo": "assets/img/bottles/dionisio.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Dionisio: Итальянский семейный нишевый дом люксового сегмента, экстракты высокой концентрации."
     },
     {
       "id": "paragon",
@@ -1006,7 +1116,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFheT1jNr-F/",
       "verification": "",
-      "photo": "assets/img/bottles/paragon.webp"
+      "photo": "assets/img/bottles/paragon.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Paragon: Нишевый дом Initio Parfums Privés, люксовый сегмент селективной парфюмерии."
     },
     {
       "id": "oud-maracuja",
@@ -1022,7 +1134,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFeYUy5Id0x/",
       "verification": "Бренд указан как Orientica",
-      "photo": ""
+      "photo": "",
+      "qualityTier": "бюджет",
+      "qualityReason": "Oud Maracuja: Доступный ближневосточный бренд, масла и value-сегмент."
     },
     {
       "id": "the-hedonist",
@@ -1039,7 +1153,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFcQi2lt0tb/",
       "verification": "",
-      "photo": "assets/img/bottles/the-hedonist.webp"
+      "photo": "assets/img/bottles/the-hedonist.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "The Hedonist: Парижский нишевый дом люксового сегмента."
     },
     {
       "id": "carmina",
@@ -1056,7 +1172,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFahEKxtyAM/",
       "verification": "",
-      "photo": "assets/img/bottles/carmina.webp"
+      "photo": "assets/img/bottles/carmina.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Carmina: Исторический люксовый дом; рыночная позиция выше дизайнерского масс-маркета."
     },
     {
       "id": "apex",
@@ -1073,7 +1191,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DER2oLlNlfb/",
       "verification": "",
-      "photo": "assets/img/bottles/apex.webp"
+      "photo": "assets/img/bottles/apex.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Apex: Ультра-люксовый нишевый дом Roja Dove, одна из самых высоких позиций на рынке."
     },
     {
       "id": "elysium-pour-homme",
@@ -1092,7 +1212,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DEKLnSWOnhE/",
       "verification": "",
-      "photo": "assets/img/bottles/elysium-pour-homme.webp"
+      "photo": "assets/img/bottles/elysium-pour-homme.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Elysium Pour Homme: Ультра-люксовый нишевый дом Roja Dove, одна из самых высоких позиций на рынке."
     },
     {
       "id": "alexandria-ii",
@@ -1108,7 +1230,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DEE_vZjOME5/",
       "verification": "",
-      "photo": "assets/img/bottles/alexandria-ii.webp"
+      "photo": "assets/img/bottles/alexandria-ii.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Alexandria II: Итальянский люксовый нишевый дом, высокая рыночная позиция."
     },
     {
       "id": "mango-skin",
@@ -1123,7 +1247,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DCGcHKjs23P/",
       "verification": "",
-      "photo": ""
+      "photo": "",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Mango Skin: Французский нишевый дом Memo Paris, люксовая селективная позиция."
     },
     {
       "id": "italian-leather",
@@ -1140,7 +1266,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DCD1DOHIwYQ/",
       "verification": "",
-      "photo": "assets/img/bottles/italian-leather.webp"
+      "photo": "assets/img/bottles/italian-leather.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Italian Leather: Французский нишевый дом Memo Paris, люксовая селективная позиция."
     },
     {
       "id": "ombre-leather",
@@ -1156,7 +1284,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DB59MfiOo1g/",
       "verification": "",
-      "photo": "assets/img/bottles/ombre-leather.webp"
+      "photo": "assets/img/bottles/ombre-leather.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Ombre Leather: Люксовый дизайнерский дом; Private Blend и ключевые релизы стоят выше масс-маркета."
     },
     {
       "id": "gypsy-water",
@@ -1174,7 +1304,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DB0yszAINmp/",
       "verification": "",
-      "photo": "assets/img/bottles/gypsy-water.webp"
+      "photo": "assets/img/bottles/gypsy-water.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Gypsy Water: Устоявшийся современный нишевый дом люксового сегмента."
     },
     {
       "id": "tuscan-leather",
@@ -1192,7 +1324,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C_Ah_glObNX/",
       "verification": "",
-      "photo": "assets/img/bottles/tuscan-leather.webp"
+      "photo": "assets/img/bottles/tuscan-leather.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Tuscan Leather: Люксовый дизайнерский дом; Private Blend и ключевые релизы стоят выше масс-маркета."
     },
     {
       "id": "the-tragedy-of-lord-george",
@@ -1207,7 +1341,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C9oAV9di8cM/",
       "verification": "",
-      "photo": "assets/img/bottles/the-tragedy-of-lord-george.webp"
+      "photo": "assets/img/bottles/the-tragedy-of-lord-george.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "The Tragedy of Lord George: Британский исторический нишевый дом, люксовая рыночная позиция."
     },
     {
       "id": "straight-to-heaven",
@@ -1224,7 +1360,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C9iMTguOpRf/",
       "verification": "",
-      "photo": "assets/img/bottles/straight-to-heaven.webp"
+      "photo": "assets/img/bottles/straight-to-heaven.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Straight to Heaven: Нишевый люксовый дом Kilian Paris (Estée Lauder), высокая рыночная позиция."
     },
     {
       "id": "falcon-leather",
@@ -1240,7 +1378,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C9Ec23GCQOq/",
       "verification": "",
-      "photo": "assets/img/bottles/falcon-leather.webp"
+      "photo": "assets/img/bottles/falcon-leather.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Falcon Leather: Французский нишевый дом люксового сегмента."
     },
     {
       "id": "matcha-meditation",
@@ -1255,7 +1395,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C9CzEgWINkI/",
       "verification": "",
-      "photo": "assets/img/bottles/matcha-meditation.webp"
+      "photo": "assets/img/bottles/matcha-meditation.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Matcha Meditation: Дизайнерская линейка Replica: выше масс-маркета, ниже высокой ниши."
     },
     {
       "id": "delina",
@@ -1272,7 +1414,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C9B6cKSidFw/",
       "verification": "",
-      "photo": "assets/img/bottles/delina.webp"
+      "photo": "assets/img/bottles/delina.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Delina: Французский нишевый дом люксового сегмента, устойчивая высокая рыночная позиция."
     },
     {
       "id": "percival",
@@ -1291,7 +1435,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C9Avi5SMuER/",
       "verification": "",
-      "photo": "assets/img/bottles/percival.webp"
+      "photo": "assets/img/bottles/percival.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Percival: Французский нишевый дом люксового сегмента, устойчивая высокая рыночная позиция."
     },
     {
       "id": "blue-talisman",
@@ -1308,7 +1454,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8_ob_fsLtu/",
       "verification": "",
-      "photo": "assets/img/bottles/blue-talisman.webp"
+      "photo": "assets/img/bottles/blue-talisman.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Blue Talisman: Парижский нишевый дом люксового сегмента."
     },
     {
       "id": "ombre-nomade",
@@ -1325,7 +1473,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C82gBIsupPQ/",
       "verification": "",
-      "photo": "assets/img/bottles/ombre-nomade.webp"
+      "photo": "assets/img/bottles/ombre-nomade.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Ombre Nomade: Люксовая линия Louis Vuitton Parfums: закрытая высокая парфюмерия модного дома."
     },
     {
       "id": "the-blazing-mr-sam",
@@ -1342,7 +1492,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8y9WKbMly4/",
       "verification": "",
-      "photo": "assets/img/bottles/the-blazing-mr-sam.webp"
+      "photo": "assets/img/bottles/the-blazing-mr-sam.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "The Blazing Mr Sam: Британский исторический нишевый дом, люксовая рыночная позиция."
     },
     {
       "id": "saks-new-york-oud",
@@ -1357,7 +1509,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8tlkqYsQWV/",
       "verification": "",
-      "photo": "assets/img/bottles/saks-new-york-oud.webp"
+      "photo": "assets/img/bottles/saks-new-york-oud.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Saks New York Oud: Нью-йоркский нишевый дом люксового сегмента."
     },
     {
       "id": "dancing-queen",
@@ -1374,7 +1528,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8m_yCyslP_/",
       "verification": "",
-      "photo": "assets/img/bottles/dancing-queen.webp"
+      "photo": "assets/img/bottles/dancing-queen.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Dancing Queen: Haute Fragrance Company — французский люксовый нишевый дом."
     },
     {
       "id": "l-homme-a-la-rose",
@@ -1390,7 +1546,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8d_da9MyIH/",
       "verification": "",
-      "photo": "assets/img/bottles/l-homme-a-la-rose.webp"
+      "photo": "assets/img/bottles/l-homme-a-la-rose.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "L'Homme à la Rose: Французский люксовый нишевый дом (в составе LVMH), высокая репутация."
     },
     {
       "id": "gentle-fluidity-silver",
@@ -1405,7 +1563,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8czCAsu1PA/",
       "verification": "",
-      "photo": "assets/img/bottles/gentle-fluidity-silver.webp"
+      "photo": "assets/img/bottles/gentle-fluidity-silver.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Gentle Fluidity Silver: Французский люксовый нишевый дом (в составе LVMH), высокая репутация."
     },
     {
       "id": "roses-musk",
@@ -1422,7 +1582,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8Y5vAQMoxf/",
       "verification": "",
-      "photo": "assets/img/bottles/roses-musk.webp"
+      "photo": "assets/img/bottles/roses-musk.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Roses Musk: Доступная ниша: собственные композиции, рыночная позиция ниже люксовых домов."
     },
     {
       "id": "cedrat-boise",
@@ -1438,7 +1600,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8YAjt0iEiU/",
       "verification": "",
-      "photo": "assets/img/bottles/cedrat-boise.webp"
+      "photo": "assets/img/bottles/cedrat-boise.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Cedrat Boise: Доступная ниша, сестра Montale; качество выше клонов, позиция ниже люкса."
     },
     {
       "id": "gumin",
@@ -1455,7 +1619,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8SRWveMoat/",
       "verification": "",
-      "photo": "assets/img/bottles/gumin.webp"
+      "photo": "assets/img/bottles/gumin.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Gumin: Итальянский семейный нишевый дом люксового сегмента, экстракты высокой концентрации."
     },
     {
       "id": "california-dream",
@@ -1472,7 +1638,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8RWk7nswiZ/",
       "verification": "",
-      "photo": "assets/img/bottles/california-dream.webp"
+      "photo": "assets/img/bottles/california-dream.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "California Dream: Люксовая линия Louis Vuitton Parfums: закрытая высокая парфюмерия модного дома."
     },
     {
       "id": "montabaco",
@@ -1487,7 +1655,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8PKeSlihU6/",
       "verification": "",
-      "photo": "assets/img/bottles/montabaco.webp"
+      "photo": "assets/img/bottles/montabaco.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Montabaco: Лондонский нишевый дом люксового сегмента."
     },
     {
       "id": "devil-s-intrigue",
@@ -1504,7 +1674,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8MonhDiAKS/",
       "verification": "",
-      "photo": "assets/img/bottles/devil-s-intrigue.webp"
+      "photo": "assets/img/bottles/devil-s-intrigue.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Devil's Intrigue: Haute Fragrance Company — французский люксовый нишевый дом."
     },
     {
       "id": "grand-soir",
@@ -1521,7 +1693,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8MeJfqsQgt/",
       "verification": "",
-      "photo": "assets/img/bottles/grand-soir.webp"
+      "photo": "assets/img/bottles/grand-soir.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Grand Soir: Французский люксовый нишевый дом (в составе LVMH), высокая репутация."
     },
     {
       "id": "reflection-man",
@@ -1538,7 +1712,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C8HZD88sxNl/",
       "verification": "",
-      "photo": "assets/img/bottles/reflection-man.webp"
+      "photo": "assets/img/bottles/reflection-man.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Reflection Man: Оманский нишевый дом высокого класса: собственные композиции, люксовая рыночная позиция."
     },
     {
       "id": "tygar",
@@ -1555,7 +1731,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C5yXVJ0sUVU/",
       "verification": "",
-      "photo": "assets/img/bottles/tygar.webp"
+      "photo": "assets/img/bottles/tygar.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Tygar: Люксовая коллекция Bvlgari Le Gemme, не массовая линейка дома."
     },
     {
       "id": "aventus-absolu",
@@ -1573,7 +1751,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C5RCPxGiWe2/",
       "verification": "",
-      "photo": "assets/img/bottles/aventus-absolu.webp"
+      "photo": "assets/img/bottles/aventus-absolu.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Aventus Absolu: Исторический люксовый дом; рыночная позиция выше дизайнерского масс-маркета."
     },
     {
       "id": "addictive-vibration",
@@ -1590,7 +1770,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C4m2LJjoIhN/",
       "verification": "",
-      "photo": "assets/img/bottles/addictive-vibration.webp"
+      "photo": "assets/img/bottles/addictive-vibration.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Addictive Vibration: Нишевый дом Initio Parfums Privés, люксовый сегмент селективной парфюмерии."
     },
     {
       "id": "black-orchid",
@@ -1604,7 +1786,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C3l-e36oHNC/",
       "verification": "",
-      "photo": "assets/img/bottles/black-orchid.webp"
+      "photo": "assets/img/bottles/black-orchid.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Black Orchid: Люксовый дизайнерский дом; Private Blend и ключевые релизы стоят выше масс-маркета."
     },
     {
       "id": "oud-wood",
@@ -1622,7 +1806,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C3ilIZJL-xW/",
       "verification": "",
-      "photo": "assets/img/bottles/oud-wood.webp"
+      "photo": "assets/img/bottles/oud-wood.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Oud Wood: Люксовый дизайнерский дом; Private Blend и ключевые релизы стоят выше масс-маркета."
     },
     {
       "id": "eyes-closed",
@@ -1640,7 +1826,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C3fUdEgsgMl/",
       "verification": "",
-      "photo": "assets/img/bottles/eyes-closed.webp"
+      "photo": "assets/img/bottles/eyes-closed.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Eyes Closed: Устоявшийся современный нишевый дом люксового сегмента."
     },
     {
       "id": "cherry-smoke",
@@ -1657,7 +1845,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C3YZ9U3LW_m/",
       "verification": "",
-      "photo": "assets/img/bottles/cherry-smoke.webp"
+      "photo": "assets/img/bottles/cherry-smoke.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Cherry Smoke: Люксовый дизайнерский дом; Private Blend и ключевые релизы стоят выше масс-маркета."
     },
     {
       "id": "her-majesty-the-oud",
@@ -1675,7 +1865,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C3VrzbWsdF1/",
       "verification": "",
-      "photo": "assets/img/bottles/her-majesty-the-oud.webp"
+      "photo": "assets/img/bottles/her-majesty-the-oud.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Her Majesty the Oud: Британский исторический дом; современная линейка — люксовая ниша."
     },
     {
       "id": "afternoon-swim",
@@ -1690,7 +1882,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C3LTXxuMBju/",
       "verification": "",
-      "photo": "assets/img/bottles/afternoon-swim.webp"
+      "photo": "assets/img/bottles/afternoon-swim.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Afternoon Swim: Люксовая линия Louis Vuitton Parfums: закрытая высокая парфюмерия модного дома."
     },
     {
       "id": "woman-in-gold",
@@ -1707,7 +1901,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C3JpRlFIbAq/",
       "verification": "",
-      "photo": "assets/img/bottles/woman-in-gold.webp"
+      "photo": "assets/img/bottles/woman-in-gold.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Woman in Gold: Нишевый люксовый дом Kilian Paris (Estée Lauder), высокая рыночная позиция."
     },
     {
       "id": "lost-cherry",
@@ -1725,7 +1921,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C25Rn9NM-Aw/",
       "verification": "",
-      "photo": "assets/img/bottles/lost-cherry.webp"
+      "photo": "assets/img/bottles/lost-cherry.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Lost Cherry: Люксовый дизайнерский дом; Private Blend и ключевые релизы стоят выше масс-маркета."
     },
     {
       "id": "petit-matin",
@@ -1743,7 +1941,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C2xqs2KLMdo/",
       "verification": "",
-      "photo": "assets/img/bottles/petit-matin.webp"
+      "photo": "assets/img/bottles/petit-matin.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Petit Matin: Французский люксовый нишевый дом (в составе LVMH), высокая репутация."
     },
     {
       "id": "love-don-t-be-shy",
@@ -1761,7 +1961,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C2fqv4bLesU/",
       "verification": "Название передано русским переводом",
-      "photo": "assets/img/bottles/love-don-t-be-shy.webp"
+      "photo": "assets/img/bottles/love-don-t-be-shy.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Love Don't Be Shy: Нишевый люксовый дом Kilian Paris (Estée Lauder), высокая рыночная позиция."
     },
     {
       "id": "apres-l-amour-no-4",
@@ -1775,7 +1977,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C2Pxav5IRA7/",
       "verification": "",
-      "photo": "assets/img/bottles/apres-l-amour-no-4.webp"
+      "photo": "assets/img/bottles/apres-l-amour-no-4.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Apres L'Amour No. 4: Нишевый люксовый дом, дистрибуция уровня Harrods / Saks."
     },
     {
       "id": "bukhoor-no-9",
@@ -1792,7 +1996,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C2Pu05boPOJ/",
       "verification": "",
-      "photo": "assets/img/bottles/bukhoor-no-9.webp"
+      "photo": "assets/img/bottles/bukhoor-no-9.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Bukhoor No. 9: Нишевый люксовый дом, дистрибуция уровня Harrods / Saks."
     },
     {
       "id": "promise",
@@ -1810,7 +2016,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C2Fi5XHsk1d/",
       "verification": "",
-      "photo": ""
+      "photo": "",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Promise: Оманский нишевый дом высокого класса: собственные композиции, люксовая рыночная позиция."
     },
     {
       "id": "iberian-leather",
@@ -1827,7 +2035,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C14ZrAmMpAC/",
       "verification": "",
-      "photo": "assets/img/bottles/iberian-leather.webp"
+      "photo": "assets/img/bottles/iberian-leather.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Iberian Leather: Французский нишевый дом Memo Paris, люксовая селективная позиция."
     },
     {
       "id": "oligarch",
@@ -1844,7 +2054,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C1wdOArrjSC/",
       "verification": "",
-      "photo": "assets/img/bottles/oligarch.webp"
+      "photo": "assets/img/bottles/oligarch.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Oligarch: Ультра-люксовый нишевый дом Roja Dove, одна из самых высоких позиций на рынке."
     },
     {
       "id": "fan-your-flames",
@@ -1859,7 +2071,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0_FKmeMdhe/",
       "verification": "",
-      "photo": "assets/img/bottles/fan-your-flames.webp"
+      "photo": "assets/img/bottles/fan-your-flames.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Fan Your Flames: Стамбульский нишевый дом люксового сегмента."
     },
     {
       "id": "opulent-blue-classic-no-77",
@@ -1874,7 +2088,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C00jE84Ium9/",
       "verification": "В других публикациях назван Opulent Shaik Classic No. 77",
-      "photo": "assets/img/bottles/opulent-blue-classic-no-77.webp"
+      "photo": "assets/img/bottles/opulent-blue-classic-no-77.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Opulent Blue / Classic No. 77: Оригинальный релиз Designer Shaik, не номерной клон; позиция ниже европейской люкс-ниши."
     },
     {
       "id": "delina-exclusif",
@@ -1890,7 +2106,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0y5WNJs4wt/",
       "verification": "",
-      "photo": "assets/img/bottles/delina-exclusif.webp"
+      "photo": "assets/img/bottles/delina-exclusif.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Delina Exclusif: Французский нишевый дом люксового сегмента, устойчивая высокая рыночная позиция."
     },
     {
       "id": "poja-pour-homme",
@@ -1902,7 +2120,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0qs3RYryBw/",
       "verification": "Бренд не подтверждён",
-      "photo": ""
+      "photo": "",
+      "qualityTier": "не определено",
+      "qualityReason": "Poja Pour Homme: Бренд не указан или не подтверждён, уровень не назначался."
     },
     {
       "id": "b683",
@@ -1920,7 +2140,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0pGsj-rBqs/",
       "verification": "",
-      "photo": "assets/img/bottles/b683.webp"
+      "photo": "assets/img/bottles/b683.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "B683: Французский нишевый дом люксового сегмента."
     },
     {
       "id": "bois-imperial",
@@ -1937,7 +2159,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0iDSEao4Zs/",
       "verification": "Бренд не подтверждён",
-      "photo": "assets/img/bottles/bois-imperial.webp"
+      "photo": "assets/img/bottles/bois-imperial.webp",
+      "qualityTier": "не определено",
+      "qualityReason": "Bois Impérial: Бренд не указан или не подтверждён, уровень не назначался."
     },
     {
       "id": "baccarat-rouge-540",
@@ -1955,7 +2179,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0mhEkQMR8p/",
       "verification": "",
-      "photo": "assets/img/bottles/baccarat-rouge-540.webp"
+      "photo": "assets/img/bottles/baccarat-rouge-540.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Baccarat Rouge 540: Французский люксовый нишевый дом (в составе LVMH), высокая репутация."
     },
     {
       "id": "naxos",
@@ -1973,7 +2199,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0FO1o1L7y1/",
       "verification": "",
-      "photo": "assets/img/bottles/naxos.webp"
+      "photo": "assets/img/bottles/naxos.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Naxos: Итальянский люксовый нишевый дом, высокая рыночная позиция."
     },
     {
       "id": "mefisto",
@@ -1990,7 +2218,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0Cqc8ZrmnL/",
       "verification": "",
-      "photo": "assets/img/bottles/mefisto.webp"
+      "photo": "assets/img/bottles/mefisto.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Mefisto: Итальянский люксовый нишевый дом, высокая рыночная позиция."
     },
     {
       "id": "oud-for-happiness",
@@ -2009,7 +2239,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Cz-eWMFoVm-/",
       "verification": "",
-      "photo": "assets/img/bottles/oud-for-happiness.webp"
+      "photo": "assets/img/bottles/oud-for-happiness.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Oud for Happiness: Нишевый дом Initio Parfums Privés, люксовый сегмент селективной парфюмерии."
     },
     {
       "id": "uden",
@@ -2026,7 +2258,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Cz-dXJDIscn/",
       "verification": "",
-      "photo": "assets/img/bottles/uden.webp"
+      "photo": "assets/img/bottles/uden.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Uden: Итальянский люксовый нишевый дом, высокая рыночная позиция."
     },
     {
       "id": "l-immensite",
@@ -2041,7 +2275,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Cz5ylvksToQ/",
       "verification": "",
-      "photo": "assets/img/bottles/l-immensite.webp"
+      "photo": "assets/img/bottles/l-immensite.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "L'Immensité: Люксовая линия Louis Vuitton Parfums: закрытая высокая парфюмерия модного дома."
     },
     {
       "id": "wood-sage-sea-salt",
@@ -2059,7 +2295,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Czp-z_jrp35/",
       "verification": "",
-      "photo": "assets/img/bottles/wood-sage-sea-salt.webp"
+      "photo": "assets/img/bottles/wood-sage-sea-salt.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Wood Sage & Sea Salt: Престижный, но доступный дизайнерский бренд; не ультра-люкс и не масс-маркет."
     },
     {
       "id": "opus-vii",
@@ -2076,7 +2314,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CznPLrAI1kg/",
       "verification": "",
-      "photo": "assets/img/bottles/opus-vii.webp"
+      "photo": "assets/img/bottles/opus-vii.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Opus VII: Оманский нишевый дом высокого класса: собственные композиции, люксовая рыночная позиция."
     },
     {
       "id": "irish-leather",
@@ -2093,7 +2333,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Czkuo8voMXW/",
       "verification": "",
-      "photo": "assets/img/bottles/irish-leather.webp"
+      "photo": "assets/img/bottles/irish-leather.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Irish Leather: Французский нишевый дом Memo Paris, люксовая селективная позиция."
     },
     {
       "id": "french-leather",
@@ -2110,7 +2352,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Czhtrx0IaTP/",
       "verification": "",
-      "photo": "assets/img/bottles/french-leather.webp"
+      "photo": "assets/img/bottles/french-leather.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "French Leather: Французский нишевый дом Memo Paris, люксовая селективная позиция."
     },
     {
       "id": "blue-sapphire",
@@ -2127,7 +2371,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzhtAFcI0pE/",
       "verification": "",
-      "photo": "assets/img/bottles/blue-sapphire.webp"
+      "photo": "assets/img/bottles/blue-sapphire.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Blue Sapphire: Британский ультра-люксовый нишевый дом."
     },
     {
       "id": "opera",
@@ -2144,7 +2390,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzhrtJnoyMz/",
       "verification": "",
-      "photo": ""
+      "photo": "",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Opera: Итальянский люксовый нишевый дом Серджио Момо, позиция рядом с Xerjoff."
     },
     {
       "id": "black-afgano",
@@ -2160,7 +2408,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Czft95sIjVl/",
       "verification": "Указаны объёмы 30 мл, 125 мл и 250 мл",
-      "photo": "assets/img/bottles/black-afgano.webp"
+      "photo": "assets/img/bottles/black-afgano.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Black Afgano: Авторская нишевая марка Alessandro Gualtieri, высокая репутация в нише."
     },
     {
       "id": "black-pepper-amber-neroli",
@@ -2172,7 +2422,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzdQorkLAUZ/",
       "verification": "",
-      "photo": "assets/img/bottles/black-pepper-amber-neroli.webp"
+      "photo": "assets/img/bottles/black-pepper-amber-neroli.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Black Pepper & Amber, Neroli: Нишевый lifestyle-бренд с бутиками; позиция выше масс-маркета, ниже люксовой ниши."
     },
     {
       "id": "cosmos-flower",
@@ -2189,7 +2441,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzYlbJMseDX/",
       "verification": "",
-      "photo": "assets/img/bottles/cosmos-flower.webp"
+      "photo": "assets/img/bottles/cosmos-flower.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Cosmos Flower: Британский ультра-люксовый нишевый дом с высокой репутацией и ценовой полкой."
     },
     {
       "id": "pomegranate-noir",
@@ -2203,7 +2457,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CznPrpBIenh/",
       "verification": "Объём указан без единицы и не считается подтверждённым.",
-      "photo": "assets/img/bottles/pomegranate-noir.webp"
+      "photo": "assets/img/bottles/pomegranate-noir.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Pomegranate Noir: Престижный, но доступный дизайнерский бренд; не ультра-люкс и не масс-маркет."
     },
     {
       "id": "ensemble",
@@ -2221,7 +2477,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzVcM6EsA01/",
       "verification": "",
-      "photo": "assets/img/bottles/ensemble.webp"
+      "photo": "assets/img/bottles/ensemble.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Ensemble: Итальянский люксовый нишевый дом Серджио Момо, позиция рядом с Xerjoff."
     },
     {
       "id": "rouge-malachite",
@@ -2238,7 +2496,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzUxvE6oGXo/",
       "verification": "",
-      "photo": "assets/img/bottles/rouge-malachite.webp"
+      "photo": "assets/img/bottles/rouge-malachite.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Rouge Malachite: Высокая парфюмерия Giorgio Armani, отдельная люксовая линейка, не масс-маркет."
     },
     {
       "id": "tobacco-vanille",
@@ -2256,7 +2516,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzT5bn1sEgw/",
       "verification": "",
-      "photo": "assets/img/bottles/tobacco-vanille.webp"
+      "photo": "assets/img/bottles/tobacco-vanille.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Tobacco Vanille: Люксовый дизайнерский дом; Private Blend и ключевые релизы стоят выше масс-маркета."
     },
     {
       "id": "aventus-for-her",
@@ -2271,7 +2533,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzRGG_KMnz4/",
       "verification": "",
-      "photo": "assets/img/bottles/aventus-for-her.webp"
+      "photo": "assets/img/bottles/aventus-for-her.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Aventus for Her: Исторический люксовый дом; рыночная позиция выше дизайнерского масс-маркета."
     },
     {
       "id": "lust-in-paradise",
@@ -2288,7 +2552,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzQQOpRoX_2/",
       "verification": "",
-      "photo": "assets/img/bottles/lust-in-paradise.webp"
+      "photo": "assets/img/bottles/lust-in-paradise.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Lust in Paradise: Парижский нишевый дом люксового сегмента."
     },
     {
       "id": "angel-s-share",
@@ -2304,7 +2570,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzOVqDDrvQi/",
       "verification": "",
-      "photo": "assets/img/bottles/angel-s-share.webp"
+      "photo": "assets/img/bottles/angel-s-share.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Angel's Share: Нишевый люксовый дом Kilian Paris (Estée Lauder), высокая рыночная позиция."
     },
     {
       "id": "dolce-amalfi",
@@ -2321,7 +2589,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzJrG8ULnW8/",
       "verification": "",
-      "photo": "assets/img/bottles/dolce-amalfi.webp"
+      "photo": "assets/img/bottles/dolce-amalfi.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Dolce Amalfi: Итальянский люксовый нишевый дом, высокая рыночная позиция."
     },
     {
       "id": "fleur-narcotique",
@@ -2337,7 +2607,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzDZyJjMFq5/",
       "verification": "",
-      "photo": "assets/img/bottles/fleur-narcotique.webp"
+      "photo": "assets/img/bottles/fleur-narcotique.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Fleur Narcotique: Парижский нишевый дом люксового сегмента."
     },
     {
       "id": "blessed-baraka",
@@ -2355,7 +2627,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzAxKn5MdKo/",
       "verification": "",
-      "photo": "assets/img/bottles/blessed-baraka.webp"
+      "photo": "assets/img/bottles/blessed-baraka.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Blessed Baraka: Нишевый дом Initio Parfums Privés, люксовый сегмент селективной парфюмерии."
     },
     {
       "id": "layla",
@@ -2372,7 +2646,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzAAYdSIESX/",
       "verification": "",
-      "photo": "assets/img/bottles/layla.webp"
+      "photo": "assets/img/bottles/layla.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Layla: Итальянский люксовый нишевый дом, высокая рыночная позиция."
     },
     {
       "id": "molecule-01-black-tea",
@@ -2390,7 +2666,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Cx99RgUrOly/",
       "verification": "",
-      "photo": "assets/img/bottles/molecule-01-black-tea.webp"
+      "photo": "assets/img/bottles/molecule-01-black-tea.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Molecule 01 + Black Tea: Нишевый дом среднего сегмента, известен молекулярными композициями Geza Schön."
     },
     {
       "id": "green-irish-tweed",
@@ -2405,7 +2683,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CxVdUt4IRW9/",
       "verification": "",
-      "photo": "assets/img/bottles/green-irish-tweed.webp"
+      "photo": "assets/img/bottles/green-irish-tweed.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Green Irish Tweed: Исторический люксовый дом; рыночная позиция выше дизайнерского масс-маркета."
     },
     {
       "id": "chergui",
@@ -2424,7 +2704,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CxVJRmdIaYF/",
       "verification": "",
-      "photo": "assets/img/bottles/chergui.webp"
+      "photo": "assets/img/bottles/chergui.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Chergui: Классический французский нишевый дом высокой парфюмерии."
     },
     {
       "id": "marijuana",
@@ -2441,7 +2723,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CxBPr3hI2eg/",
       "verification": "Точное официальное наименование не подтверждено",
-      "photo": ""
+      "photo": "",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Marijuana: Устоявшийся современный нишевый дом люксового сегмента."
     },
     {
       "id": "black-opium",
@@ -2457,7 +2741,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwlovSXIMJ_/",
       "verification": "",
-      "photo": "assets/img/bottles/black-opium.webp"
+      "photo": "assets/img/bottles/black-opium.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Black Opium: Оригинальный массовый дизайнерский бестселлер, не нишевый люкс."
     },
     {
       "id": "interlude-man",
@@ -2475,7 +2761,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwipkATIehV/",
       "verification": "",
-      "photo": "assets/img/bottles/interlude-man.webp"
+      "photo": "assets/img/bottles/interlude-man.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Interlude Man: Оманский нишевый дом высокого класса: собственные композиции, люксовая рыночная позиция."
     },
     {
       "id": "interlude-woman",
@@ -2494,7 +2782,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Cwg_v1VoGll/",
       "verification": "",
-      "photo": "assets/img/bottles/interlude-woman.webp"
+      "photo": "assets/img/bottles/interlude-woman.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Interlude Woman: Оманский нишевый дом высокого класса: собственные композиции, люксовая рыночная позиция."
     },
     {
       "id": "amber-aoud",
@@ -2511,7 +2801,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Cwg98ZBIL4h/",
       "verification": "",
-      "photo": "assets/img/bottles/amber-aoud.webp"
+      "photo": "assets/img/bottles/amber-aoud.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Amber Aoud: Ультра-люксовый нишевый дом Roja Dove, одна из самых высоких позиций на рынке."
     },
     {
       "id": "sauvage",
@@ -2528,7 +2820,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwgGC4MoyNS/",
       "verification": "",
-      "photo": "assets/img/bottles/sauvage.webp"
+      "photo": "assets/img/bottles/sauvage.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Sauvage: Оригинальный массовый дизайнерский бестселлер, не нишевый люкс."
     },
     {
       "id": "vetiver-d-hiver",
@@ -2545,7 +2839,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Cwe5Qj9IgrS/",
       "verification": "",
-      "photo": "assets/img/bottles/vetiver-d-hiver.webp"
+      "photo": "assets/img/bottles/vetiver-d-hiver.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Vetiver d'Hiver: Высокая парфюмерия Giorgio Armani, отдельная люксовая линейка, не масс-маркет."
     },
     {
       "id": "silver-mountain-water",
@@ -2560,7 +2856,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwbRYAhoBto/",
       "verification": "",
-      "photo": "assets/img/bottles/silver-mountain-water.webp"
+      "photo": "assets/img/bottles/silver-mountain-water.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Silver Mountain Water: Исторический люксовый дом; рыночная позиция выше дизайнерского масс-маркета."
     },
     {
       "id": "escentric-01",
@@ -2577,7 +2875,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwbOWS4IZpw/",
       "verification": "",
-      "photo": "assets/img/bottles/escentric-01.webp"
+      "photo": "assets/img/bottles/escentric-01.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Escentric 01: Нишевый дом среднего сегмента, известен молекулярными композициями Geza Schön."
     },
     {
       "id": "escentric-02",
@@ -2594,7 +2894,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwbKkdtI86e/",
       "verification": "",
-      "photo": "assets/img/bottles/escentric-02.webp"
+      "photo": "assets/img/bottles/escentric-02.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Escentric 02: Нишевый дом среднего сегмента, известен молекулярными композициями Geza Schön."
     },
     {
       "id": "wild-pears",
@@ -2611,7 +2913,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwbGH22o1Ce/",
       "verification": "",
-      "photo": "assets/img/bottles/wild-pears.webp"
+      "photo": "assets/img/bottles/wild-pears.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Wild Pears: Доступная ниша: собственные композиции, рыночная позиция ниже люксовых домов."
     },
     {
       "id": "english-pear-freesia",
@@ -2628,7 +2932,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwaoR8vImz-/",
       "verification": "",
-      "photo": "assets/img/bottles/english-pear-freesia.webp"
+      "photo": "assets/img/bottles/english-pear-freesia.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "English Pear & Freesia: Престижный, но доступный дизайнерский бренд; не ультра-люкс и не масс-маркет."
     },
     {
       "id": "aventus",
@@ -2646,7 +2952,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwaOJjuo1Jj/",
       "verification": "",
-      "photo": "assets/img/bottles/aventus.webp"
+      "photo": "assets/img/bottles/aventus.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Aventus: Исторический люксовый дом; рыночная позиция выше дизайнерского масс-маркета."
     },
     {
       "id": "kinski",
@@ -2660,7 +2968,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwaDNdpogMZ/",
       "verification": "",
-      "photo": "assets/img/bottles/kinski.webp"
+      "photo": "assets/img/bottles/kinski.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Kinski: Известный нишевый проект Geza Schön из одного аромата; бренд узкий, не люксовый дом."
     },
     {
       "id": "more-than-words",
@@ -2679,7 +2989,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwZ_qobokIe/",
       "verification": "",
-      "photo": "assets/img/bottles/more-than-words.webp"
+      "photo": "assets/img/bottles/more-than-words.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "More Than Words: Итальянский люксовый нишевый дом, высокая рыночная позиция."
     },
     {
       "id": "chocolate-greedy",
@@ -2696,7 +3008,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwZ8auCo9QE/",
       "verification": "",
-      "photo": "assets/img/bottles/chocolate-greedy.webp"
+      "photo": "assets/img/bottles/chocolate-greedy.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Chocolate Greedy: Доступная ниша: собственные композиции, рыночная позиция ниже люксовых домов."
     },
     {
       "id": "in-the-city-of-sin",
@@ -2713,7 +3027,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwYdenEIHOE/",
       "verification": "",
-      "photo": "assets/img/bottles/in-the-city-of-sin.webp"
+      "photo": "assets/img/bottles/in-the-city-of-sin.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "In the City of Sin: Нишевый люксовый дом Kilian Paris (Estée Lauder), высокая рыночная позиция."
     },
     {
       "id": "bal-d-afrique",
@@ -2730,7 +3046,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwXIF9QIDBG/",
       "verification": "",
-      "photo": "assets/img/bottles/bal-d-afrique.webp"
+      "photo": "assets/img/bottles/bal-d-afrique.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Bal d'Afrique: Устоявшийся современный нишевый дом люксового сегмента."
     },
     {
       "id": "kirke",
@@ -2744,7 +3062,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwWGyoao9zU/",
       "verification": "",
-      "photo": "assets/img/bottles/kirke.webp"
+      "photo": "assets/img/bottles/kirke.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Kirke: Итальянский семейный нишевый дом люксового сегмента, экстракты высокой концентрации."
     },
     {
       "id": "mandarino-di-amalfi",
@@ -2762,7 +3082,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwVVK2Kox4E/",
       "verification": "",
-      "photo": "assets/img/bottles/mandarino-di-amalfi.webp"
+      "photo": "assets/img/bottles/mandarino-di-amalfi.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Mandarino di Amalfi: Люксовый дизайнерский дом; Private Blend и ключевые релизы стоят выше масс-маркета."
     },
     {
       "id": "cocaine",
@@ -2777,7 +3099,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwUpFG5IJi8/",
       "verification": "",
-      "photo": "assets/img/bottles/cocaine.webp"
+      "photo": "assets/img/bottles/cocaine.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Cocaine: Нишевый дом среднего сегмента."
     },
     {
       "id": "andromeda",
@@ -2795,7 +3119,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwUmnDIo3Jg/",
       "verification": "",
-      "photo": "assets/img/bottles/andromeda.webp"
+      "photo": "assets/img/bottles/andromeda.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Andromeda: Итальянский семейный нишевый дом люксового сегмента, экстракты высокой концентрации."
     },
     {
       "id": "kissing",
@@ -2813,7 +3139,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwTp8n-oNRB/",
       "verification": "",
-      "photo": "assets/img/bottles/kissing.webp"
+      "photo": "assets/img/bottles/kissing.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Kissing: Нишевый люксовый дом Kilian Paris (Estée Lauder), высокая рыночная позиция."
     },
     {
       "id": "pink-molecule",
@@ -2830,7 +3158,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwTjIkvou_h/",
       "verification": "",
-      "photo": "assets/img/bottles/pink-molecule.webp"
+      "photo": "assets/img/bottles/pink-molecule.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "Pink Molecule: Датский нишевый дом среднего сегмента."
     },
     {
       "id": "love-tuberose",
@@ -2847,7 +3177,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwTgSaIIzH_/",
       "verification": "",
-      "photo": "assets/img/bottles/love-tuberose.webp"
+      "photo": "assets/img/bottles/love-tuberose.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Love Tuberose: Оманский нишевый дом высокого класса: собственные композиции, люксовая рыночная позиция."
     },
     {
       "id": "erba-pura",
@@ -2864,7 +3196,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwTe1kAoSbv/",
       "verification": "",
-      "photo": "assets/img/bottles/erba-pura.webp"
+      "photo": "assets/img/bottles/erba-pura.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Erba Pura: Итальянский люксовый нишевый дом, высокая рыночная позиция."
     },
     {
       "id": "black-phantom",
@@ -2880,7 +3214,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwTb3vRI-xD/",
       "verification": "",
-      "photo": "assets/img/bottles/black-phantom.webp"
+      "photo": "assets/img/bottles/black-phantom.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Black Phantom: Нишевый люксовый дом Kilian Paris (Estée Lauder), высокая рыночная позиция."
     },
     {
       "id": "fetish-pour-homme",
@@ -2895,7 +3231,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwQhw-woqCI/",
       "verification": "",
-      "photo": "assets/img/bottles/fetish-pour-homme.webp"
+      "photo": "assets/img/bottles/fetish-pour-homme.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Fetish Pour Homme: Ультра-люксовый нишевый дом Roja Dove, одна из самых высоких позиций на рынке."
     },
     {
       "id": "1872-vetiver",
@@ -2910,7 +3248,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwQfzp0oTTI/",
       "verification": "",
-      "photo": "assets/img/bottles/1872-vetiver.webp"
+      "photo": "assets/img/bottles/1872-vetiver.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "1872 Vetiver: Британский ультра-люксовый нишевый дом с высокой репутацией и ценовой полкой."
     },
     {
       "id": "no-5-floral-amber-sensual-musk",
@@ -2928,7 +3268,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwPU-Ibo1UW/",
       "verification": "",
-      "photo": "assets/img/bottles/no-5-floral-amber-sensual-musk.webp"
+      "photo": "assets/img/bottles/no-5-floral-amber-sensual-musk.webp",
+      "qualityTier": "среднее качество",
+      "qualityReason": "No. 5 Floral Amber Sensual Musk: Авторский нишевый дом среднего сегмента."
     },
     {
       "id": "nolita",
@@ -2945,7 +3287,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwQi3jmIzlP/",
       "verification": "",
-      "photo": "assets/img/bottles/nolita.webp"
+      "photo": "assets/img/bottles/nolita.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Nolita: Нью-йоркский нишевый дом люксового сегмента."
     },
     {
       "id": "black-saffron",
@@ -2964,7 +3308,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwX4IRgodJD/",
       "verification": "",
-      "photo": "assets/img/bottles/black-saffron.webp"
+      "photo": "assets/img/bottles/black-saffron.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Black Saffron: Устоявшийся современный нишевый дом люксового сегмента."
     },
     {
       "id": "vodka-on-the-rocks",
@@ -2985,7 +3331,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwV_tdSoAZ9/",
       "verification": "",
-      "photo": "assets/img/bottles/vodka-on-the-rocks.webp"
+      "photo": "assets/img/bottles/vodka-on-the-rocks.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Vodka on the Rocks: Нишевый люксовый дом Kilian Paris (Estée Lauder), высокая рыночная позиция."
     },
     {
       "id": "private-blend-amber-absolute",
@@ -3000,7 +3348,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzaNxM8IAhw/",
       "verification": "",
-      "photo": "assets/img/bottles/private-blend-amber-absolute.webp"
+      "photo": "assets/img/bottles/private-blend-amber-absolute.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Private Blend Amber Absolute: Люксовый дизайнерский дом; Private Blend и ключевые релизы стоят выше масс-маркета."
     },
     {
       "id": "megamare",
@@ -3017,7 +3367,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzYU_EZrfcA/",
       "verification": "",
-      "photo": "assets/img/bottles/megamare.webp"
+      "photo": "assets/img/bottles/megamare.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Megamare: Нишевая марка Alessandro Gualtieri, та же авторская люксовая ниша, что Nasomatto."
     },
     {
       "id": "fleur-de-portofino",
@@ -3034,7 +3386,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzksIZLorqF/",
       "verification": "",
-      "photo": "assets/img/bottles/fleur-de-portofino.webp"
+      "photo": "assets/img/bottles/fleur-de-portofino.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Fleur de Portofino: Люксовый дизайнерский дом; Private Blend и ключевые релизы стоят выше масс-маркета."
     },
     {
       "id": "soleil-blanc",
@@ -3048,7 +3402,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DLt0AxeTofW/",
       "verification": "",
-      "photo": "assets/img/bottles/soleil-blanc.webp"
+      "photo": "assets/img/bottles/soleil-blanc.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Soleil Blanc: Люксовый дизайнерский дом; Private Blend и ключевые релизы стоят выше масс-маркета."
     },
     {
       "id": "good-girl-gone-bad",
@@ -3067,7 +3423,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzaPJYIo_DF/",
       "verification": "",
-      "photo": "assets/img/bottles/good-girl-gone-bad.webp"
+      "photo": "assets/img/bottles/good-girl-gone-bad.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Good Girl Gone Bad: Нишевый люксовый дом Kilian Paris (Estée Lauder), высокая рыночная позиция."
     },
     {
       "id": "pur-oud",
@@ -3079,7 +3437,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/DFrwU9wtp9_/",
       "verification": "Бренд не подтверждён",
-      "photo": "assets/img/bottles/pur-oud.webp"
+      "photo": "assets/img/bottles/pur-oud.webp",
+      "qualityTier": "не определено",
+      "qualityReason": "Pur Oud: Бренд не указан или не подтверждён, уровень не назначался."
     },
     {
       "id": "accento",
@@ -3093,7 +3453,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwXcF7DIlg2/",
       "verification": "",
-      "photo": ""
+      "photo": "",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Accento: Итальянский люксовый нишевый дом Серджио Момо, позиция рядом с Xerjoff."
     },
     {
       "id": "ganymede",
@@ -3108,7 +3470,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/C0o-TTjLX8f/",
       "verification": "",
-      "photo": "assets/img/bottles/ganymede.webp"
+      "photo": "assets/img/bottles/ganymede.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Ganymede: Французский нишевый дом люксового сегмента."
     },
     {
       "id": "arabesque",
@@ -3120,7 +3484,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CzAwC82oxCF/",
       "verification": "Модель названа; бренд не указан",
-      "photo": ""
+      "photo": "",
+      "qualityTier": "не определено",
+      "qualityReason": "Arabesque: Бренд не указан или не подтверждён, уровень не назначался."
     },
     {
       "id": "bitter-peach",
@@ -3137,7 +3503,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/Cy__UP8Ixy9/",
       "verification": "",
-      "photo": "assets/img/bottles/bitter-peach.webp"
+      "photo": "assets/img/bottles/bitter-peach.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Bitter Peach: Люксовый дизайнерский дом; Private Blend и ключевые релизы стоят выше масс-маркета."
     },
     {
       "id": "moroccan-leather",
@@ -3154,7 +3522,9 @@
       "volumes": [],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwUd27OIf5y/",
       "verification": "",
-      "photo": "assets/img/bottles/moroccan-leather.webp"
+      "photo": "assets/img/bottles/moroccan-leather.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Moroccan Leather: Французский нишевый дом Memo Paris, люксовая селективная позиция."
     },
     {
       "id": "viking",
@@ -3172,7 +3542,9 @@
       ],
       "reel": "https://www.instagram.com/queen_perfumeastana/reel/CwV030xIEPt/",
       "verification": "",
-      "photo": "assets/img/bottles/viking.webp"
+      "photo": "assets/img/bottles/viking.webp",
+      "qualityTier": "хорошее качество",
+      "qualityReason": "Viking: Исторический люксовый дом; рыночная позиция выше дизайнерского масс-маркета."
     }
   ]
 }

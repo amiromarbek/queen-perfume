@@ -234,6 +234,11 @@ h2 { font-size: clamp(36px, 5vw, 58px); }
   outline: none;
 }
 .search input:focus, .select-wrap select:focus { border-color: var(--gold); }
+.select-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
 .select-wrap { display: grid; gap: 8px; color: var(--muted); font-size: 13px; }
 .moods { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip, .mood {
@@ -310,6 +315,11 @@ h2 { font-size: clamp(36px, 5vw, 58px); }
 }
 .card-body { padding: 18px 18px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .card-brand { color: var(--gold); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; min-height: 1.2em; }
+.quality-line {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
 .card h3 { font-size: 30px; }
 .notes-preview { color: var(--muted); font-size: 14px; min-height: 42px; }
 .volume-line {
@@ -439,7 +449,7 @@ h2 { font-size: clamp(36px, 5vw, 58px); }
   .nav, .header-wa { display: none; }
   .menu-toggle { display: block; margin-left: auto; }
   .mobile-nav.is-open { display: flex; }
-  .hero-grid, .about-grid, .contacts-card, .footer-grid, .modal-panel, .grid {
+  .hero-grid, .about-grid, .contacts-card, .footer-grid, .modal-panel, .grid, .select-row {
     grid-template-columns: 1fr;
   }
   .hero { padding-top: 28px; }

@@ -19,6 +19,7 @@ const state = {
   query: "",
   brand: "",
   mood: "",
+  quality: "",
 };
 
 function escapeHtml(value) {
@@ -92,7 +93,18 @@ function matches(item) {
   if (state.brand === "__unknown__" && item.brandKnown) return false;
   if (state.brand && state.brand !== "__unknown__" && item.brand !== state.brand) return false;
   if (state.mood && !itemMoods(item).includes(state.mood)) return false;
+  if (state.quality && item.qualityTier !== state.quality) return false;
   return true;
+}
+
+function renderQuality() {
+  const select = document.getElementById("quality-filter");
+  if (select) select.value = state.quality;
+  const root = document.getElementById("quality-filters");
+  if (!root) return;
+  root.querySelectorAll("[data-quality]").forEach((btn) => {
+    btn.classList.toggle("is-on", btn.dataset.quality === state.quality);
+  });
 }
 
 function renderMoods() {
@@ -132,6 +144,7 @@ function renderGrid() {
           <div class="card-body">
             <div class="card-brand">${brand ? escapeHtml(brand) : "Бренд не указан"}</div>
             <h3>${escapeHtml(item.model)}</h3>
+            <p class="quality-line">${escapeHtml(item.qualityTier || "не определено")}</p>
             <p class="notes-preview">${escapeHtml(notes)}</p>
             ${item.volumes.length ? `<p class="volume-line">Объём: ${escapeHtml(item.volumes.join(", "))}</p>` : ""}
             <p class="price-line">${PRICE_LINE}</p>
@@ -153,6 +166,7 @@ function openModal(id) {
   document.getElementById("modal-visual").innerHTML = bottleVisual(item);
   document.getElementById("modal-brand").textContent = item.brandKnown ? item.brand : "Бренд не указан";
   document.getElementById("modal-title").textContent = item.model;
+  document.getElementById("modal-quality").textContent = item.qualityTier || "не определено";
   document.getElementById("modal-notes").innerHTML = item.notes.length
     ? item.notes.map((note) => `<span class="chip">${escapeHtml(note)}</span>`).join("")
     : `<span class="chip">Заметки не указаны</span>`;
@@ -197,6 +211,18 @@ function bindUi() {
     state.brand = event.target.value;
     renderGrid();
   });
+  document.getElementById("quality-filter").addEventListener("change", (event) => {
+    state.quality = event.target.value;
+    renderQuality();
+    renderGrid();
+  });
+  document.getElementById("quality-filters").addEventListener("click", (event) => {
+    const btn = event.target.closest("[data-quality]");
+    if (!btn) return;
+    state.quality = btn.dataset.quality;
+    renderQuality();
+    renderGrid();
+  });
   document.getElementById("mood-filters").addEventListener("click", (event) => {
     const btn = event.target.closest("[data-mood]");
     if (!btn) return;
@@ -208,8 +234,10 @@ function bindUi() {
     state.query = "";
     state.brand = "";
     state.mood = "";
+    state.quality = "";
     document.getElementById("search").value = "";
     document.getElementById("brand-filter").value = "";
+    renderQuality();
     renderMoods();
     renderGrid();
   });
@@ -244,6 +272,7 @@ async function init() {
   state.items = data.items;
   document.getElementById("hero-count").textContent = String(state.items.length);
   renderBrands(state.items);
+  renderQuality();
   renderMoods();
   bindUi();
   renderGrid();
