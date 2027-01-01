@@ -355,7 +355,7 @@ function bindUi() {
 }
 
 async function init() {
-  const response = await fetch("assets/data/catalog.json");
+  const response = await fetch("assets/data/catalog.json?v=20270101c");
   const data = await response.json();
   state.items = data.items;
   document.getElementById("hero-count").textContent = String(state.items.length);
