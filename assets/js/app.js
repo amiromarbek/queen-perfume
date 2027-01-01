@@ -44,6 +44,43 @@ function waLink(item) {
   return `${WA_BASE}?text=${encodeURIComponent(text)}`;
 }
 
+function usableNotes(item) {
+  return (item.notes || [])
+    .map((note) => String(note).trim())
+    .filter((note) => note && !/точное описание не указано/i.test(note) && !/^extrait de parfum$/i.test(note) && !/^концентрация\s/i.test(note));
+}
+
+function hasStem(text, stems) {
+  return stems.some((stem) => new RegExp(`(^|[^\\p{L}\\p{N}])${stem}`, "iu").test(text));
+}
+
+function wearHint(item) {
+  const notes = usableNotes(item);
+  if (!notes.length) {
+    return "Кому подойдёт и когда носить — уточните у консультанта: характер в каталоге не указан.";
+  }
+  const text = notes.join(" ").toLowerCase();
+  const listed = notes.slice(0, 4).join(", ");
+  let who = `тем, кому близок характер: ${listed}`;
+  if (hasStem(text, ["мужск"])) who = "мужчинам";
+  else if (hasStem(text, ["женственн", "женск"])) who = "женщинам";
+  else if (hasStem(text, ["унисекс"])) who = "в формате унисекс";
+
+  let when = "в течение дня, если характер вам близок";
+  if (hasStem(text, ["летн", "морск", "цитрус", "свеж", "зелён", "зелен", "мятн", "минерал", "грейпфрут", "лимон", "бергамот", "мандарин"])) {
+    when = "днём и в тёплую погоду";
+  } else if (hasStem(text, ["дым", "табак", "кож", "уд", "восточ", "амбр", "гурман", "сладк", "ваниль", "шоколад", "кофе", "ром", "коньяк", "какао"])) {
+    when = "вечером и в прохладную погоду";
+  } else if (hasStem(text, ["цветоч", "роз", "жасмин", "пион", "ирис", "фиалк", "магнол", "ландыш", "тубероз", "османтус"])) {
+    when = "днём и вечером";
+  } else if (hasStem(text, ["мягк", "уютн", "спокой"])) {
+    when = "в спокойной обстановке";
+  } else if (hasStem(text, ["глубок", "насыщен", "тёпл", "тепл", "прям", "соблазн", "провокац"])) {
+    when = "вечером или когда нужен более плотный аромат";
+  }
+  return `Подойдёт ${who}. Уместен ${when}.`;
+}
+
 function hashHue(text) {
   let h = 0;
   for (const ch of text) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
@@ -145,6 +182,7 @@ function renderGrid() {
             <div class="card-brand">${brand ? escapeHtml(brand) : "Бренд не указан"}</div>
             <h3>${escapeHtml(item.model)}</h3>
             <p class="quality-line">${escapeHtml(item.qualityTier || "не определено")}</p>
+            <p class="wear-line">${escapeHtml(wearHint(item))}</p>
             <p class="notes-preview">${escapeHtml(notes)}</p>
             ${item.volumes.length ? `<p class="volume-line">Объём: ${escapeHtml(item.volumes.join(", "))}</p>` : ""}
             <p class="price-line">${PRICE_LINE}</p>
@@ -159,14 +197,24 @@ function renderGrid() {
     .join("");
 }
 
+function closeMobileNav() {
+  const toggle = document.querySelector(".menu-toggle");
+  const mobile = document.getElementById("mobile-nav");
+  mobile.classList.remove("is-open");
+  mobile.hidden = true;
+  toggle.setAttribute("aria-expanded", "false");
+}
+
 function openModal(id) {
   const item = state.items.find((entry) => entry.id === id);
   if (!item) return;
+  closeMobileNav();
   const modal = document.getElementById("product-modal");
   document.getElementById("modal-visual").innerHTML = bottleVisual(item);
   document.getElementById("modal-brand").textContent = item.brandKnown ? item.brand : "Бренд не указан";
   document.getElementById("modal-title").textContent = item.model;
   document.getElementById("modal-quality").textContent = item.qualityTier || "не определено";
+  document.getElementById("modal-wear").textContent = wearHint(item);
   document.getElementById("modal-notes").innerHTML = item.notes.length
     ? item.notes.map((note) => `<span class="chip">${escapeHtml(note)}</span>`).join("")
     : `<span class="chip">Заметки не указаны</span>`;
@@ -197,7 +245,7 @@ function closeModal() {
   const modal = document.getElementById("product-modal");
   modal.hidden = true;
   document.body.style.overflow = "";
-  if (location.hash && location.hash !== "#catalog" && location.hash !== "#about" && location.hash !== "#contacts" && location.hash !== "#top") {
+  if (location.hash && location.hash !== "#catalog" && location.hash !== "#about" && location.hash !== "#contacts" && location.hash !== "#reviews" && location.hash !== "#top") {
     history.replaceState(null, "", "#catalog");
   }
 }
@@ -260,9 +308,7 @@ function bindUi() {
     toggle.setAttribute("aria-expanded", String(open));
   });
   mobile.addEventListener("click", () => {
-    mobile.classList.remove("is-open");
-    mobile.hidden = true;
-    toggle.setAttribute("aria-expanded", "false");
+    closeMobileNav();
   });
 }
 
