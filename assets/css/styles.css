@@ -286,6 +286,8 @@ h2 { font-size: clamp(36px, 5vw, 58px); }
   gap: 18px;
 }
 .card {
+  position: relative;
+  scroll-margin-top: calc(var(--header) + 12px);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
@@ -294,6 +296,18 @@ h2 { font-size: clamp(36px, 5vw, 58px); }
   flex-direction: column;
   min-height: 100%;
   transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.card-back {
+  display: none;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  text-decoration: none;
+  color: var(--gold-2);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--line);
+  background: rgba(7, 6, 5, 0.92);
 }
 .card:hover { transform: translateY(-4px); border-color: rgba(212, 175, 90, 0.5); }
 .card-visual {
@@ -443,6 +457,7 @@ h2 { font-size: clamp(36px, 5vw, 58px); }
   width: min(860px, 100%);
   display: grid;
   grid-template-columns: 0.85fr 1.15fr;
+  grid-template-rows: auto 1fr;
   background: #12100c;
   border: 1px solid var(--line);
   border-radius: 28px;
@@ -451,12 +466,38 @@ h2 { font-size: clamp(36px, 5vw, 58px); }
   box-shadow: var(--shadow);
   animation: rise 0.28s ease;
 }
+.modal-toolbar {
+  grid-column: 1 / -1;
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  background: rgba(18, 16, 12, 0.96);
+  border-bottom: 1px solid var(--line);
+}
+.modal-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  min-width: 112px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, #f0d78c, #c4963a);
+  color: #1a1408;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+}
 .modal-close {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  width: 40px;
-  height: 40px;
+  position: static;
+  width: 48px;
+  height: 48px;
   border-radius: 50%;
   border: 1px solid var(--line);
   background: rgba(0,0,0,0.35);
@@ -519,9 +560,15 @@ h2 { font-size: clamp(36px, 5vw, 58px); }
   .catalog, .about, .contacts { padding: 56px 0; }
   .reviews { padding-bottom: 56px; }
   .contacts-card, .reviews-card { padding: 24px; }
+  .card-back { display: inline-flex; }
   .card-visual { height: 190px; }
-  .modal { padding: 10px; align-items: end; }
-  .modal-panel { border-radius: 22px 22px 16px 16px; max-height: 92vh; overflow: auto; }
+  .modal { padding: 0; align-items: stretch; }
+  .modal-panel {
+    width: 100%;
+    max-height: 100vh;
+    min-height: 100vh;
+    border-radius: 0;
+  }
   .modal-body h2 { font-size: 36px; }
   .modal-body { padding: 24px 20px 28px; }
   .header-catalog { font-size: 11px; }
