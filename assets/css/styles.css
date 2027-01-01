@@ -11,7 +11,7 @@
   --danger-soft: #e8c9a0;
   --shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
   --radius: 22px;
-  --header: 84px;
+  --header: 130px;
 }
 
 * { box-sizing: border-box; }
@@ -58,7 +58,7 @@ button, input, select { font: inherit; }
   border-bottom: 1px solid var(--line);
 }
 .header-inner {
-  min-height: var(--header);
+  min-height: 76px;
   display: flex;
   align-items: center;
   gap: 24px;
@@ -97,6 +97,8 @@ button, input, select { font: inherit; }
   padding: 8px 4px;
 }
 .header-pick, .header-wa { white-space: nowrap; }
+.btn-ig { gap: 8px; }
+.btn-ig svg { width: 18px; height: 18px; fill: currentColor; flex: 0 0 auto; }
 .header-wa { margin-left: 0; }
 .menu-toggle {
   display: none;
@@ -121,6 +123,32 @@ button, input, select { font: inherit; }
   padding: 8px 20px 20px;
 }
 .mobile-nav a { text-decoration: none; }
+.socials {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 0 12px;
+}
+.socials a {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--gold-2);
+  background: rgba(255, 255, 255, 0.02);
+  text-decoration: none;
+}
+.socials a:hover, .socials a:focus-visible {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.socials svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
 
 .btn {
   display: inline-flex;
@@ -532,8 +560,9 @@ h2 { font-size: clamp(36px, 5vw, 58px); }
 }
 
 @media (max-width: 960px) {
-  :root { --header: 72px; }
-  .header-inner { gap: 8px; min-height: var(--header); }
+  :root { --header: 118px; }
+  .header-inner { gap: 8px; min-height: 64px; }
+  .socials { padding-bottom: 10px; }
   .brand img { height: 46px; }
   .nav { display: none; }
   .header-actions { margin-left: auto; }
